@@ -364,6 +364,52 @@ const PaperScene = (() => {
     },
   });
 
+  /* ---------- The mystery bird ---------- */
+
+  const yiguirro = (x, y) => `<g ${CUT}>
+    <path d="M ${x - 12} ${y + 2} l -12 6 l 2 -8 Z" fill="#8a6a4a"/>
+    <ellipse cx="${x}" cy="${y}" rx="13" ry="9" fill="#a07a55"/><ellipse cx="${x + 2}" cy="${y + 3}" rx="8" ry="5" fill="#c9a77f"/>
+    <circle cx="${x + 11}" cy="${y - 7}" r="7" fill="#a07a55"/><circle cx="${x + 13}" cy="${y - 8}" r="1.6" fill="#2a1a10"/>
+    <path d="M ${x + 17} ${y - 8} l 7 2 l -7 2 Z" fill="#d9a441"/>
+    <path d="M ${x - 2} ${y + 8} v 6 M ${x + 4} ${y + 8} v 6" stroke="#6b4a2c" stroke-width="1.6"/></g>
+    <text x="${x + 18}" y="${y - 20}" font-family="Georgia, serif" font-size="22" fill="#2b3a63">?</text>`;
+  // A ceiling fan seen through a window: the blades spin in the live layer, and "bird" notes float out.
+  const fanWindow = (cx, cy) => {
+    live += `<g transform="translate(${cx} ${cy})"><g class="spin">
+      <ellipse cx="0" cy="-15" rx="5" ry="14" fill="#8a6a4a"/><ellipse cx="0" cy="15" rx="5" ry="14" fill="#8a6a4a"/>
+      <ellipse cx="-15" cy="0" rx="14" ry="5" fill="#8a6a4a"/><ellipse cx="15" cy="0" rx="14" ry="5" fill="#8a6a4a"/>
+      <circle r="5" fill="#5b3a2a"/></g></g>`;
+    for (let i = 0; i < 4; i++) {
+      live += `<text class="note-rise" style="animation-delay:${i * 1.1}s" x="${cx + 24 + i * 5}" y="${cy - 26 - i * 4}" font-family="Georgia, serif" font-size="${16 + (i % 2) * 5}" fill="#2b3a63">${['♪', '♫', '♪', '♬'][i]}</text>`;
+    }
+    return `<g ${CUT}><rect x="${cx - 34}" y="${cy - 30}" width="68" height="60" fill="#fbe7a6"/>
+      <rect x="${cx - 1.5}" y="${cy - 30}" width="3" height="10" fill="#5b3a2a"/></g>`;
+  };
+  const apartment = (x, base, w, h) => {
+    let win = '';
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 2; c++) {
+      win += `<rect x="${x + 14 + c * (w - 50)}" y="${base - h + 18 + r * 52}" width="22" height="26" fill="#7fa3b8"/>`;
+    }
+    return `<g ${CUT}><rect x="${x}" y="${base - h}" width="${w}" height="${h + 40}" fill="#f1dcc0"/>
+      <rect x="${x - 4}" y="${base - h - 10}" width="${w + 8}" height="12" fill="#c98552"/>${win}</g>`;
+  };
+
+  Object.assign(PAINT, {
+    // The mystery bird: a sunny afternoon, an apartment with the singing fan, and a puzzled yigüirro.
+    fanbird: (y, sx) => {
+      const left = sx > 200;
+      const bx = left ? 14 : 246;
+      const tx = left ? 175 : 225;
+      return cloudBank(y, B(y), '#cfe9ea')
+        + cloud(left ? 300 : 90, y + 70, 0.8)
+        + wave(y + 150, 18, 0.018, 2, B(y), '#8fbf7f')
+        + apartment(bx, y + 380, 140, 210)
+        + fanWindow(bx + 70, y + 250)
+        + roundTree(left ? 175 : 225, y + 395, 1.6) + yiguirro(tx + (left ? -6 : 6), y + 335)
+        + wave(y + 380, 10, 0.03, 1, B(y), '#6fa86a');
+    },
+  });
+
   const CYCLE = ['island', 'jungle', 'sea', 'mountain', 'countryside', 'city', 'desert', 'forest', 'snow'];
 
   function build(lessons) {

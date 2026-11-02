@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-11-costa-rica-pajaro-misterioso",
+    "title": "El pájaro misterioso",
+    "titleFr": "L'oiseau mystère",
+    "titleEn": "The mystery bird",
+    "place": "Costa Rica",
+    "placeEn": "Costa Rica",
+    "date": "2026-11-02",
+    "landscape": "fanbird",
+    "summaryFr": "Un chant d'oiseau que Julie entend encore et encore, tous les voisins interrogés… et une solution très inattendue.",
+    "summaryEn": "A birdsong Julie keeps hearing, every neighbor asked… and a very unexpected answer."
+  },
+  {
     "id": "2026-10-michoacan-4-cuento-2",
     "title": "El camino de las monarcas (II)",
     "titleFr": "Le chemin des monarques, 2e partie (un conte de Julie)",

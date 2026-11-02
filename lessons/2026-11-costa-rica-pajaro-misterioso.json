@@ -1,0 +1,145 @@
+{
+  "id": "2026-11-costa-rica-pajaro-misterioso",
+  "title": "El pájaro misterioso",
+  "titleFr": "L'oiseau mystère",
+  "titleEn": "The mystery bird",
+  "place": "Costa Rica",
+  "placeEn": "Costa Rica",
+  "date": "2026-11-02",
+  "landscape": "fanbird",
+  "level": "B1",
+  "summaryFr": "Un chant d'oiseau que Julie entend encore et encore, tous les voisins interrogés… et une solution très inattendue.",
+  "summaryEn": "A birdsong Julie keeps hearing, every neighbor asked… and a very unexpected answer.",
+  "story": [
+    {
+      "sentences": [
+        { "es": "Durante varios días, escuché el mismo canto de pájaro, una y otra vez.", "fr": "Pendant plusieurs jours, j'ai entendu le même chant d'oiseau, encore et encore.", "en": "For several days, I heard the same birdsong, over and over again." },
+        { "es": "Lo seguía escuchando, pero no lograba reconocerlo.", "fr": "Je continuais à l'entendre, mais je n'arrivais pas à le reconnaître.", "en": "I kept hearing it, but I couldn't recognize it." },
+        { "es": "En Costa Rica hay pájaros por todas partes, así que no era tan raro.", "fr": "Au Costa Rica, il y a des oiseaux partout, donc ce n'était pas si étrange.", "en": "In Costa Rica there are birds everywhere, so it wasn't that strange." },
+        { "es": "Pero tenía mucha curiosidad: ¿qué pájaro era?", "fr": "Mais j'étais très curieuse : quel oiseau était-ce ?", "en": "But I was very curious: what bird was it?" }
+      ]
+    },
+    {
+      "sentences": [
+        { "es": "Entonces empecé a preguntarles a mis vecinos.", "fr": "Alors j'ai commencé à demander à mes voisins.", "en": "So I started asking my neighbors." },
+        { "es": "—¿Ustedes escuchan ese pájaro? ¿Saben qué pájaro es?", "fr": "— Vous entendez cet oiseau ? Vous savez quel oiseau c'est ?", "en": "“Do you hear that bird? Do you know what bird it is?”" },
+        { "es": "Les pregunté a todos, uno por uno.", "fr": "Je leur ai demandé à tous, un par un.", "en": "I asked every one of them, one by one." },
+        { "es": "Pero el misterio seguía sin resolverse.", "fr": "Mais le mystère n'était toujours pas résolu.", "en": "But the mystery was still unsolved." }
+      ]
+    },
+    {
+      "sentences": [
+        { "es": "Hasta que un día, por fin, lo descubrí.", "fr": "Jusqu'au jour où, enfin, j'ai trouvé.", "en": "Until one day, at last, I figured it out." },
+        { "es": "El canto no venía de ningún árbol ni de ningún pájaro…", "fr": "Le chant ne venait d'aucun arbre ni d'aucun oiseau…", "en": "The song wasn't coming from any tree or any bird…" },
+        { "es": "¡Venía del ventilador de nuestro apartamento!", "fr": "Il venait du ventilateur de notre appartement !", "en": "It was coming from the fan in our apartment!" },
+        { "es": "Hacía un ruidito que sonaba igual que un pájaro.", "fr": "Il faisait un petit bruit qui ressemblait exactement à un oiseau.", "en": "It made a little noise that sounded just like a bird." },
+        { "es": "¡Qué risa! Y pensar que les había preguntado a todos los vecinos…", "fr": "Quelle rigolade ! Et dire que j'avais demandé à tous les voisins…", "en": "How funny! And to think I had asked all the neighbors…" }
+      ]
+    },
+    {
+      "sentences": [
+        { "es": "¿Sabías que en Costa Rica viven más de novecientas especies de pájaros?", "fr": "Savais-tu qu'au Costa Rica vivent plus de neuf cents espèces d'oiseaux ?", "en": "Did you know that more than nine hundred species of birds live in Costa Rica?" },
+        { "es": "El ave nacional es el yigüirro, un pájaro marrón muy sencillo.", "fr": "L'oiseau national est le yigüirro, un oiseau brun tout simple.", "en": "The national bird is the yigüirro (clay-colored thrush), a very plain brown bird." },
+        { "es": "Se dice que su canto anuncia la llegada de las lluvias.", "fr": "On dit que son chant annonce l'arrivée des pluies.", "en": "It's said that its song announces the arrival of the rains." },
+        { "es": "Pero el pájaro más famoso de nuestro apartamento… ¡es el ventilador!", "fr": "Mais l'oiseau le plus célèbre de notre appartement… c'est le ventilateur !", "en": "But the most famous bird in our apartment… is the fan!" }
+      ]
+    }
+  ],
+  "vocabulary": [
+    { "es": "el canto", "fr": "le chant (d'un oiseau)", "en": "song (of a bird)", "note": "Cantar = chanter. Le chant d'un oiseau, c'est « el canto », pas « la canción ».", "noteEn": "Cantar = to sing. A bird's song is “el canto”, not “la canción”." },
+    { "es": "una y otra vez", "fr": "encore et encore", "en": "over and over again" },
+    { "es": "lograr", "fr": "réussir à, arriver à", "en": "to manage to", "match": "lograba" },
+    { "es": "reconocer", "fr": "reconnaître", "en": "to recognize", "match": "reconocerlo" },
+    { "es": "la curiosidad", "fr": "la curiosité", "en": "curiosity", "note": "Tener curiosidad = être curieux, curieuse.", "noteEn": "Tener curiosidad = to be curious." },
+    { "es": "el vecino, la vecina", "fr": "le voisin, la voisine", "en": "neighbor", "match": ["vecinos"] },
+    { "es": "uno por uno", "fr": "un par un", "en": "one by one" },
+    { "es": "resolver", "fr": "résoudre", "en": "to solve", "match": "resolverse", "note": "Verbe irrégulier : resuelvo, resuelves… Participe : resuelto.", "noteEn": "Irregular verb: resuelvo, resuelves… Past participle: resuelto." },
+    { "es": "descubrir", "fr": "découvrir, trouver", "en": "to discover, figure out", "match": "descubrí" },
+    { "es": "el ventilador", "fr": "le ventilateur", "en": "fan" },
+    { "es": "el ruidito", "fr": "le petit bruit", "en": "little noise", "note": "Diminutif de « el ruido ». En Amérique latine, on adore les diminutifs en -ito : un cafecito, ahorita…", "noteEn": "Diminutive of “el ruido”. Latin Americans love -ito diminutives: un cafecito, ahorita…" },
+    { "es": "¡Qué risa!", "fr": "Quelle rigolade !", "en": "How funny!", "match": "Qué risa" },
+    { "es": "el ave", "fr": "l'oiseau", "en": "bird", "note": "Mot féminin, mais « el ave » au singulier, comme « el alma ». « El pájaro » est plus courant pour les petits oiseaux.", "noteEn": "A feminine word, but “el ave” in the singular, like “el alma”. “El pájaro” is more common for small birds." },
+    { "es": "anunciar", "fr": "annoncer", "en": "to announce", "match": "anuncia" }
+  ],
+  "grammar": {
+    "title": "Continuer, commencer, toujours pas : seguir + gérondif, empezar a, seguir sin",
+    "titleEn": "Keep doing, start doing, still not: seguir + gerund, empezar a, seguir sin",
+    "explanation": "Pour dire qu'une action continue, l'espagnol utilise « seguir + gérondif » : « seguía escuchándolo » (je continuais à l'entendre). Le gérondif se forme avec -ando pour les verbes en -ar (escuchar → escuchando) et -iendo pour les verbes en -er et -ir (hacer → haciendo, vivir → viviendo). Les pronoms se collent à la fin, avec un accent écrit : escuchándolo.\n\n« Seguir sin + infinitif » veut dire « toujours pas » : « el misterio seguía sin resolverse » (le mystère n'était toujours pas résolu).\n\nEt pour le début d'une action : « empezar a + infinitif » : « empecé a preguntarles » (j'ai commencé à leur demander).",
+    "explanationEn": "To say an action keeps going, Spanish uses “seguir + gerund”: “seguía escuchándolo” (I kept hearing it). The gerund ends in -ando for -ar verbs (escuchar → escuchando) and -iendo for -er and -ir verbs (hacer → haciendo, vivir → viviendo). Pronouns attach to the end, with a written accent: escuchándolo.\n\n“Seguir sin + infinitive” means “still not”: “el misterio seguía sin resolverse” (the mystery was still unsolved).\n\nAnd for the start of an action: “empezar a + infinitive”: “empecé a preguntarles” (I started asking them).",
+    "examples": [
+      { "es": "Lo seguía escuchando, pero no lograba reconocerlo.", "fr": "Je continuais à l'entendre… (seguir + gérondif)", "en": "I kept hearing it… (seguir + gerund)" },
+      { "es": "Entonces empecé a preguntarles a mis vecinos.", "fr": "Alors j'ai commencé à demander à mes voisins. (empezar a)", "en": "So I started asking my neighbors. (empezar a)" },
+      { "es": "Pero el misterio seguía sin resolverse.", "fr": "Mais le mystère n'était toujours pas résolu. (seguir sin)", "en": "But the mystery was still unsolved. (seguir sin)" }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué escuchaba Julie una y otra vez?",
+      "options": ["El canto de un pájaro", "La música de los vecinos", "Un perro"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿A quién le preguntó qué pájaro era?",
+      "options": ["A todos sus vecinos", "A un guía de la selva", "A su mamá"],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "Los vecinos resolvieron el misterio.",
+      "answer": false,
+      "explanation": "C'est Julie qui l'a découvert : le bruit venait du ventilateur !",
+      "explanationEn": "Julie figured it out herself: the noise came from the fan!"
+    },
+    {
+      "type": "choice",
+      "question": "¿De dónde venía el canto?",
+      "options": ["Del ventilador del apartamento", "De un árbol del jardín", "De la casa de los vecinos"],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "El yigüirro es el ave nacional de Costa Rica.",
+      "answer": true,
+      "explanation": "« El ave nacional es el yigüirro, un pájaro marrón muy sencillo. »"
+    },
+    {
+      "type": "fill",
+      "sentence": "Durante días, ___ escuchando el mismo canto.",
+      "hint": "seguir, yo — à l'imparfait (ça durait)",
+      "hintEn": "seguir, yo — imperfecto (it went on)",
+      "options": ["seguía", "empecé", "sigo"],
+      "answer": "seguía",
+      "explanation": "Une action qui continue → seguir + gérondif, à l'imperfecto car ça durait.",
+      "explanationEn": "An action that keeps going → seguir + gerund, in the imperfecto because it went on."
+    },
+    {
+      "type": "fill",
+      "sentence": "Entonces ___ a preguntarles a mis vecinos.",
+      "hint": "empezar, yo — le début d'une action, une fois",
+      "hintEn": "empezar, yo — the start of an action, once",
+      "options": ["empecé", "seguía", "empezaba"],
+      "answer": "empecé",
+      "explanation": "Le début d'une action précise → empezar a, à l'indefinido.",
+      "explanationEn": "The start of a specific action → empezar a, in the indefinido."
+    },
+    {
+      "type": "fill",
+      "sentence": "El ruido venía del ___ de nuestro apartamento.",
+      "options": ["ventilador", "vecino", "canto"],
+      "answer": "ventilador"
+    },
+    {
+      "type": "translate",
+      "fr": "Le mystère n'était toujours pas résolu.",
+      "en": "The mystery was still unsolved.",
+      "es": "El misterio seguía sin resolverse."
+    }
+  ],
+  "reply": {
+    "prompt": "Mamá, ¿alguna vez confundiste un ruido con otra cosa? ¡Cuéntame! Y dime: ¿qué sigues haciendo todos los días?",
+    "promptFr": "Raconte-moi une fois où tu as confondu un bruit avec autre chose ! Puis dis-moi ce que tu continues à faire chaque jour, avec « sigo + gérondif ».",
+    "promptEn": "Tell me about a time you mistook a noise for something else! Then tell me something you keep doing every day, with “sigo + gerund”."
+  }
+}
