@@ -360,6 +360,15 @@ function highlight(text, matcher, vocab) {
   return out + esc(text.slice(last));
 }
 
+// Small "Photo: author · licence" line under pictures that are not Julie's own.
+function creditLine(o) {
+  if (!o.credit) return '';
+  const lic = o.license === 'PD' ? t('credit.pd') : o.license || '';
+  const text = `${t('credit.photo')} ${o.credit}${lic ? ` · ${lic}` : ''}`;
+  return `<small class="credit">${o.source
+    ? `<a href="${esc(o.source)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text)}</small>`;
+}
+
 function viewStory(host, lesson) {
   const matcher = vocabMatcher(lesson);
   const vocab = lesson.vocabulary || [];
@@ -367,8 +376,8 @@ function viewStory(host, lesson) {
   const body = lesson.story.map((block, bi) => {
     if (block.image) {
       const cap = tx(block, 'caption');
-      return `<figure><img src="${esc(block.image)}" alt="${esc(cap)}" loading="lazy">
-        ${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+      return `<figure${block.small ? ' class="small"' : ''}><img src="${esc(block.image)}" alt="${esc(cap)}" loading="lazy">
+        ${cap || block.credit ? `<figcaption>${esc(cap)}${creditLine(block)}</figcaption>` : ''}</figure>`;
     }
     const spans = block.sentences.map((s) => {
       const i = sentences.push(s) - 1;
@@ -547,7 +556,7 @@ function viewExercises(host, lesson) {
     } else {
       const choice = b.dataset.val;
       const correct = ex.type === 'truefalse' ? String(ex.answer) === choice
-        : ex.type === 'choice' ? Number(choice) === ex.answer
+        : ex.type === 'choice' || ex.type === 'picture' ? Number(choice) === ex.answer
           : choice === ex.answer;
       answers[i] = { choice, correct };
     }
@@ -568,8 +577,10 @@ function renderExercise(ex, i, a) {
   const head = `<div class="kind">${t(`ex.${ex.type}`)}</div>`;
   const locked = a && !a.pending ? 'disabled' : '';
   let body = '';
-  if (ex.type === 'choice') {
-    body = `<p class="q"><span class="num">${i + 1}.</span>${esc(ex.question)}</p>
+  if (ex.type === 'choice' || ex.type === 'picture') {
+    const pic = ex.type === 'picture'
+      ? `<figure class="pic"><img src="${esc(ex.image)}" alt="" loading="lazy">${creditLine(ex) ? `<figcaption>${creditLine(ex)}</figcaption>` : ''}</figure>` : '';
+    body = `${pic}<p class="q"><span class="num">${i + 1}.</span>${esc(ex.question || '¿Qué nube es?')}</p>
       <div class="options">${ex.options.map((o, oi) => {
         const cls = a ? (oi === ex.answer ? 'correct' : String(oi) === a.choice ? 'wrong' : '') : '';
         return `<button type="button" class="option ${cls}" data-ex="${i}" data-val="${oi}" ${locked}>${esc(o)}</button>`;

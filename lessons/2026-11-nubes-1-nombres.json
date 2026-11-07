@@ -1,0 +1,521 @@
+{
+  "id": "2026-11-nubes-1-nombres",
+  "title": "Los nombres de las nubes",
+  "titleFr": "Le nom des nuages",
+  "titleEn": "The names of the clouds",
+  "place": "Le ciel",
+  "placeEn": "The sky",
+  "date": "2026-11-07",
+  "landscape": "cloudatlas",
+  "level": "B1",
+  "cover": "lessons/media/2026-11-nubes-1-nombres/cumulos.jpg",
+  "summaryFr": "Comment un pharmacien anglais a donné un nom aux nuages, et les dix familles de nuages, de la plus haute à la plus basse.",
+  "summaryEn": "How an English pharmacist gave the clouds their names, and the ten cloud families, from highest to lowest.",
+  "story": [
+    {
+      "sentences": [
+        {
+          "es": "Mamá, hoy no te cuento un viaje: te hablo del cielo.",
+          "fr": "Maman, aujourd'hui je ne te raconte pas un voyage : je te parle du ciel.",
+          "en": "Mom, today I'm not telling you about a trip: I'm telling you about the sky."
+        },
+        {
+          "es": "¿Sabías que las nubes tienen nombres, como las personas?",
+          "fr": "Tu savais que les nuages ont des noms, comme les gens ?",
+          "en": "Did you know that clouds have names, just like people?"
+        },
+        {
+          "es": "En 1802, un farmacéutico inglés llamado Luke Howard les dio nombres en latín.",
+          "fr": "En 1802, un pharmacien anglais qui s'appelait Luke Howard leur a donné des noms en latin.",
+          "en": "In 1802, an English pharmacist called Luke Howard gave them Latin names."
+        },
+        {
+          "es": "Cirrus quiere decir «rizo de pelo», cumulus quiere decir «montón» y stratus, «capa».",
+          "fr": "Cirrus veut dire « boucle de cheveux », cumulus veut dire « tas » et stratus, « couche ».",
+          "en": "Cirrus means “curl of hair”, cumulus means “heap” and stratus, “layer”."
+        },
+        {
+          "es": "Y nimbus era la nube que trae la lluvia.",
+          "fr": "Et nimbus, c'était le nuage qui apporte la pluie.",
+          "en": "And nimbus was the cloud that brings rain."
+        },
+        {
+          "es": "Al poeta alemán Goethe le gustaron tanto estos nombres que les escribió poemas.",
+          "fr": "Le poète allemand Goethe a tellement aimé ces noms qu'il leur a écrit des poèmes.",
+          "en": "The German poet Goethe liked these names so much that he wrote poems to them."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/howard.jpg",
+      "caption": "Luke Howard (1772–1864), « le parrain des nuages ».",
+      "captionEn": "Luke Howard (1772–1864), “the godfather of clouds”.",
+      "small": true,
+      "credit": "Auteur inconnu",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:Luke_Howard.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Hoy los científicos cuentan diez familias de nubes y las ordenan por su altura.",
+          "fr": "Aujourd'hui, les scientifiques comptent dix familles de nuages et les classent selon leur hauteur.",
+          "en": "Today scientists count ten cloud families and sort them by height."
+        },
+        {
+          "es": "Las más altas son los cirros, los cirrocúmulos y los cirroestratos.",
+          "fr": "Les plus hauts sont les cirrus, les cirrocumulus et les cirrostratus.",
+          "en": "The highest are cirrus, cirrocumulus and cirrostratus."
+        },
+        {
+          "es": "Están a más de cinco kilómetros y son de hielo, porque allí arriba hace muchísimo frío.",
+          "fr": "Ils sont à plus de cinq kilomètres et ils sont faits de glace, parce que là-haut il fait très, très froid.",
+          "en": "They're more than five kilometers up and they're made of ice, because it's very, very cold up there."
+        },
+        {
+          "es": "Los cirros parecen pelos blancos peinados por el viento.",
+          "fr": "Les cirrus ressemblent à des cheveux blancs coiffés par le vent.",
+          "en": "Cirrus clouds look like white hair combed by the wind."
+        },
+        {
+          "es": "Los cirroestratos son un velo tan fino que a veces dibujan un círculo de luz alrededor del sol.",
+          "fr": "Les cirrostratus sont un voile si fin qu'ils dessinent parfois un cercle de lumière autour du soleil.",
+          "en": "Cirrostratus clouds are such a thin veil that they sometimes draw a circle of light around the sun."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/cirros.jpg",
+      "caption": "Des cirrus : de longs cheveux de glace.",
+      "captionEn": "Cirrus: long strands of ice.",
+      "credit": "Simon A. Eugster",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cirrus_clouds_with_3D_look.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/cirrocumulos.jpg",
+      "caption": "Des cirrocumulus : de tout petits grains, très haut.",
+      "captionEn": "Cirrocumulus: tiny grains, very high up.",
+      "credit": "King of Hearts",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cirrocumulus_clouds_Thousand_Oaks_July_2010.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/cirroestratos.jpg",
+      "caption": "Un cirrostratus et son halo autour du soleil.",
+      "captionEn": "Cirrostratus with its halo around the sun.",
+      "credit": "Franz van Duns",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024-03-01_-_Cirrostratus_-_halo_%2822_deg%29_centered_on_sun_-_DSN2151-1.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Un poco más abajo, entre dos y siete kilómetros, están los altocúmulos y los altoestratos.",
+          "fr": "Un peu plus bas, entre deux et sept kilomètres, il y a les altocumulus et les altostratus.",
+          "en": "A bit lower, between two and seven kilometers, come altocumulus and altostratus."
+        },
+        {
+          "es": "Los altocúmulos parecen pequeñas ovejas blancas, y los altoestratos, una sábana gris.",
+          "fr": "Les altocumulus ressemblent à de petits moutons blancs, et les altostratus, à un drap gris.",
+          "en": "Altocumulus look like little white sheep, and altostratus like a gray sheet."
+        },
+        {
+          "es": "El nimboestrato es la nube más triste de todas: es más oscuro que los otros y trae lluvia durante horas.",
+          "fr": "Le nimbostratus est le plus triste de tous : il est plus sombre que les autres et il apporte de la pluie pendant des heures.",
+          "en": "Nimbostratus is the saddest of them all: it is darker than the others and brings rain for hours."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/altocumulos.jpg",
+      "caption": "Des altocumulus : un troupeau de petits moutons.",
+      "captionEn": "Altocumulus: a flock of little sheep.",
+      "credit": "Bidgee",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Altocumulus.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/altoestratos.jpg",
+      "caption": "Un altostratus : un drap gris (avec des stratocumulus en dessous).",
+      "captionEn": "Altostratus: a gray sheet (with stratocumulus below).",
+      "credit": "W.carter",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Altostratus_with_stratocumulus_under_2.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/nimboestratos.jpg",
+      "caption": "Un nimbostratus : la pluie pour toute la journée.",
+      "captionEn": "Nimbostratus: rain for the whole day.",
+      "credit": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nimbostratus_pannus.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Las nubes más bajas son los estratocúmulos, los estratos y los cúmulos.",
+          "fr": "Les nuages les plus bas sont les stratocumulus, les stratus et les cumulus.",
+          "en": "The lowest clouds are stratocumulus, stratus and cumulus."
+        },
+        {
+          "es": "Un estrato es casi como la niebla, pero no toca el suelo.",
+          "fr": "Un stratus, c'est presque comme le brouillard, mais il ne touche pas le sol.",
+          "en": "A stratus is almost like fog, but it doesn't touch the ground."
+        },
+        {
+          "es": "Los cúmulos son las nubes de los dibujos de niños: blancas, redondas y de buen tiempo.",
+          "fr": "Les cumulus sont les nuages des dessins d'enfants : blancs, ronds et de beau temps.",
+          "en": "Cumulus are the clouds in children's drawings: white, round and fair-weather."
+        },
+        {
+          "es": "Pero cuidado: un cúmulo puede crecer y convertirse en un cumulonimbo, la nube de tormenta.",
+          "fr": "Mais attention : un cumulus peut grandir et devenir un cumulonimbus, le nuage d'orage.",
+          "en": "But watch out: a cumulus can grow and turn into a cumulonimbus, the storm cloud."
+        },
+        {
+          "es": "Es la nube más grande de todas: ¡puede ser más alta que el Everest!",
+          "fr": "C'est le plus grand de tous les nuages : il peut être plus haut que l'Everest !",
+          "en": "It is the biggest cloud of all: it can be taller than Everest!"
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/estratocumulos.jpg",
+      "caption": "Des stratocumulus : de grosses masses grises serrées.",
+      "captionEn": "Stratocumulus: big gray clumps packed together.",
+      "credit": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stratocumulus_stratiformis_%C3%BCber_dem_Wachtk%C3%BCppel.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/estratos.jpg",
+      "caption": "Un stratus vu du mont Vodno, en Macédoine du Nord.",
+      "captionEn": "Stratus seen from Mount Vodno, North Macedonia.",
+      "credit": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stratus_clouds_Vodno_4.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/cumulos.jpg",
+      "caption": "Des cumulus au-dessus de l'Andalousie.",
+      "captionEn": "Cumulus over Andalusia.",
+      "credit": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cumulus_clouds_Andalucia.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/cumulonimbos.jpg",
+      "caption": "Un cumulonimbus et son « enclume », au-dessus de Varsovie.",
+      "captionEn": "A cumulonimbus with its “anvil”, over Warsaw.",
+      "credit": "Kamil Nowacki",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_over_Warsaw%2C_Poland.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "En 2017, el Atlas Internacional de Nubes añadió nombres nuevos.",
+          "fr": "En 2017, l'Atlas international des nuages a ajouté de nouveaux noms.",
+          "en": "In 2017, the International Cloud Atlas added new names."
+        },
+        {
+          "es": "Uno de ellos es asperitas: parece un mar agitado visto desde abajo.",
+          "fr": "L'un d'eux, c'est asperitas : on dirait une mer agitée vue d'en dessous.",
+          "en": "One of them is asperitas: it looks like a rough sea seen from below."
+        },
+        {
+          "es": "Y ahora también tienen nombre las nubes que hacemos los humanos, como las estelas de los aviones.",
+          "fr": "Et maintenant, les nuages que nous fabriquons, nous les humains, ont aussi un nom, comme les traînées des avions.",
+          "en": "And now the clouds we humans make have names too, like the trails left by planes."
+        },
+        {
+          "es": "Así que, cuando mires el cielo, ¡podrás saludarlas por su nombre!",
+          "fr": "Alors, quand tu regarderas le ciel, tu pourras les saluer par leur nom !",
+          "en": "So when you look at the sky, you'll be able to greet them by name!"
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/asperitas.jpg",
+      "caption": "Asperitas : la mer agitée vue d'en dessous.",
+      "captionEn": "Asperitas: a rough sea seen from below.",
+      "credit": "Rubbish computer",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Asperitas_Galley_Common_June_30_2022_01.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-1-nombres/estelas.jpg",
+      "caption": "Des traînées d'avion au coucher du soleil.",
+      "captionEn": "Plane trails at sunset.",
+      "credit": "AlixSaz",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Contrails_in_the_sky_at_sunset.jpg"
+    }
+  ],
+  "vocabulary": [
+    {
+      "es": "el farmacéutico",
+      "fr": "le pharmacien",
+      "en": "pharmacist"
+    },
+    {
+      "es": "el rizo",
+      "fr": "la boucle (de cheveux)",
+      "en": "curl (of hair)",
+      "note": "Pelo rizado = cheveux bouclés.",
+      "noteEn": "Pelo rizado = curly hair."
+    },
+    {
+      "es": "el montón",
+      "fr": "le tas",
+      "en": "heap, pile",
+      "note": "« Un montón de » veut aussi dire « plein de » : un montón de nubes.",
+      "noteEn": "“Un montón de” also means “lots of”: un montón de nubes."
+    },
+    {
+      "es": "la capa",
+      "fr": "la couche",
+      "en": "layer",
+      "note": "Le même mot veut aussi dire « la cape ».",
+      "noteEn": "The same word also means “cape”."
+    },
+    {
+      "es": "la altura",
+      "fr": "la hauteur, l'altitude",
+      "en": "height, altitude"
+    },
+    {
+      "es": "el hielo",
+      "fr": "la glace",
+      "en": "ice",
+      "note": "Un cubito de hielo = un glaçon. Ne pas confondre avec « el cielo ».",
+      "noteEn": "Un cubito de hielo = an ice cube. Don't mix it up with “el cielo” (the sky)."
+    },
+    {
+      "es": "el velo",
+      "fr": "le voile",
+      "en": "veil"
+    },
+    {
+      "es": "la sábana",
+      "fr": "le drap",
+      "en": "(bed) sheet",
+      "note": "Attention à l'accent : « la sabana », sans accent, c'est la savane !",
+      "noteEn": "Watch the accent: “la sabana”, without it, is the savanna!"
+    },
+    {
+      "es": "la niebla",
+      "fr": "le brouillard",
+      "en": "fog"
+    },
+    {
+      "es": "el suelo",
+      "fr": "le sol",
+      "en": "ground"
+    },
+    {
+      "es": "crecer",
+      "fr": "grandir, pousser",
+      "en": "to grow",
+      "note": "Irrégulier à la 1re personne : yo crezco.",
+      "noteEn": "Irregular in the first person: yo crezco."
+    },
+    {
+      "es": "la tormenta",
+      "fr": "l'orage",
+      "en": "storm",
+      "note": "Faux ami : ce n'est pas une « tourmente », c'est un orage.",
+      "noteEn": "In French it's “orage”, not “tourmente”."
+    },
+    {
+      "es": "agitado",
+      "fr": "agité",
+      "en": "rough, choppy"
+    },
+    {
+      "es": "la estela",
+      "match": "estelas",
+      "fr": "la traînée (d'un avion), le sillage",
+      "en": "trail (of a plane), wake"
+    }
+  ],
+  "grammar": {
+    "title": "Comparer : más… que, tan… como, el más…",
+    "titleEn": "Comparing: más… que, tan… como, el más…",
+    "explanation": "Pour comparer, l'espagnol utilise « más + adjectif + que » (plus… que) et « menos + adjectif + que » (moins… que) : « es más oscuro que los otros ».\n\nPour l'égalité, on dit « tan + adjectif + como » (aussi… que) : « no es tan alto como el cirro ». Attention : « como », pas « que » !\n\nPour le superlatif (le plus…), on met l'article devant « más » : « la nube más grande de todas ». Après le superlatif, « de » remplace le « de » français : « la más triste de todas ».\n\nEt pour dire « très, très », on ajoute -ísimo : mucho → muchísimo, alto → altísimo.",
+    "explanationEn": "To compare, Spanish uses “más + adjective + que” (more… than) and “menos + adjective + que” (less… than): “es más oscuro que los otros”.\n\nFor equality, it's “tan + adjective + como” (as… as): “no es tan alto como el cirro”. Careful: “como”, not “que”!\n\nFor the superlative (the most…), put the article before “más”: “la nube más grande de todas”. After a superlative, use “de” (in, of): “la más triste de todas”.\n\nAnd to say “very, very”, add -ísimo: mucho → muchísimo, alto → altísimo.",
+    "examples": [
+      {
+        "es": "Es más oscuro que los otros.",
+        "fr": "Il est plus sombre que les autres. (más… que)",
+        "en": "It is darker than the others. (más… que)"
+      },
+      {
+        "es": "Las más altas son los cirros.",
+        "fr": "Les plus hauts sont les cirrus. (superlatif)",
+        "en": "The highest are cirrus. (superlative)"
+      },
+      {
+        "es": "Es la nube más grande de todas.",
+        "fr": "C'est le plus grand de tous les nuages. (superlatif + de)",
+        "en": "It is the biggest cloud of all. (superlative + de)"
+      },
+      {
+        "es": "¡Puede ser más alta que el Everest!",
+        "fr": "Il peut être plus haut que l'Everest ! (más… que)",
+        "en": "It can be taller than Everest! (más… que)"
+      },
+      {
+        "es": "Allí arriba hace muchísimo frío.",
+        "fr": "Là-haut, il fait très, très froid. (-ísimo)",
+        "en": "It's very, very cold up there. (-ísimo)"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-1-nombres/quiz-cirros.jpg",
+      "question": "¿Qué nube es?",
+      "options": [
+        "Cúmulos",
+        "Cirros",
+        "Estratos"
+      ],
+      "answer": 1,
+      "explanation": "De fins filaments blancs, très haut : des cirrus, les « boucles de cheveux ».",
+      "explanationEn": "Thin white wisps, very high up: cirrus, the “curls of hair”.",
+      "credit": "W.carter",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quill-shaped_cirrus_cloud.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-1-nombres/quiz-altocumulos.jpg",
+      "question": "¿Qué nube es?",
+      "options": [
+        "Altocúmulos",
+        "Nimboestratos",
+        "Cumulonimbos"
+      ],
+      "answer": 0,
+      "explanation": "De petits moutons blancs, à hauteur moyenne : des altocumulus.",
+      "explanationEn": "Little white sheep at mid height: altocumulus.",
+      "credit": "Felix Rubinstein",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Altocumulus_cloud.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-1-nombres/quiz-nimboestratos.jpg",
+      "question": "Estas nubes oscuras traen lluvia durante horas. ¿Cómo se llaman?",
+      "options": [
+        "Cirros",
+        "Cúmulos",
+        "Nimboestratos"
+      ],
+      "answer": 2,
+      "explanation": "Sombre, épais, plein de pluie : le nimbostratus.",
+      "explanationEn": "Dark, thick, full of rain: nimbostratus.",
+      "credit": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dark_rain_clouds_departing_over_Brofjorden.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-1-nombres/quiz-cumulos.jpg",
+      "question": "¿Qué nube es?",
+      "options": [
+        "Cúmulos",
+        "Cirroestratos",
+        "Altoestratos"
+      ],
+      "answer": 0,
+      "explanation": "Blancs, ronds, en chou-fleur, de beau temps : des cumulus.",
+      "explanationEn": "White, round, cauliflower-shaped, fair-weather: cumulus.",
+      "credit": "PiccoloNamek",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:GoldenMedows.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-1-nombres/quiz-estratocumulos.jpg",
+      "question": "Nubes bajas, grises, en grandes masas. ¿Qué son?",
+      "options": [
+        "Cirrocúmulos",
+        "Estratocúmulos",
+        "Cirros"
+      ],
+      "answer": 1,
+      "explanation": "Bas et en grosses masses : des stratocumulus. (Les cirrocumulus sont tout petits et très hauts.)",
+      "explanationEn": "Low, in big clumps: stratocumulus. (Cirrocumulus are tiny and very high.)",
+      "credit": "Joydeep",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stratocumulus_clouds_21072012.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-1-nombres/quiz-cirroestratos.jpg",
+      "question": "Un velo muy fino y alto cubre el sol. ¿Qué nube es?",
+      "options": [
+        "Cumulonimbo",
+        "Estrato",
+        "Cirroestrato"
+      ],
+      "answer": 2,
+      "explanation": "Un voile haut et fin devant le soleil : un cirrostratus.",
+      "explanationEn": "A high, thin veil in front of the sun: cirrostratus.",
+      "credit": "The Great Cloudwatcher",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cirrostratus_with_mock_sun.jpg"
+    },
+    {
+      "type": "choice",
+      "question": "¿Quién dio nombres en latín a las nubes?",
+      "options": [
+        "Un farmacéutico inglés",
+        "Un poeta alemán",
+        "Un pintor español"
+      ],
+      "answer": 0,
+      "explanation": "Luke Howard, en 1802. Goethe, le poète allemand, lui a écrit des poèmes.",
+      "explanationEn": "Luke Howard, in 1802. Goethe, the German poet, wrote poems about them."
+    },
+    {
+      "type": "fill",
+      "sentence": "El cumulonimbo puede ser más alto ___ el Everest.",
+      "options": [
+        "que",
+        "como",
+        "de"
+      ],
+      "answer": "que",
+      "explanation": "más… que = plus… que.",
+      "explanationEn": "más… que = more… than."
+    },
+    {
+      "type": "fill",
+      "sentence": "Es la nube más grande ___ todas.",
+      "options": [
+        "de",
+        "que",
+        "como"
+      ],
+      "answer": "de",
+      "explanation": "Après un superlatif : « de todas » (de tous).",
+      "explanationEn": "After a superlative: “de todas” (of all)."
+    },
+    {
+      "type": "translate",
+      "fr": "Les cirrus sont plus hauts que les cumulus.",
+      "en": "Cirrus clouds are higher than cumulus clouds.",
+      "es": "Los cirros son más altos que los cúmulos."
+    }
+  ],
+  "reply": {
+    "prompt": "Mamá, ¿qué nubes ves hoy desde tu ventana? ¿Son más altas o más bajas que ayer? ¿Cuál es la nube más bonita que has visto?",
+    "promptFr": "Quels nuages vois-tu aujourd'hui par ta fenêtre ? Sont-ils plus hauts ou plus bas qu'hier ? Quel est le plus beau nuage que tu aies vu ?",
+    "promptEn": "What clouds can you see from your window today? Are they higher or lower than yesterday? What's the most beautiful cloud you've ever seen?"
+  }
+}

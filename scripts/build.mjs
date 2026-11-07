@@ -22,7 +22,7 @@ async function check(file, l) {
   if (!/^[a-z0-9-]+$/.test(l.id || '')) err('"id" may only contain a-z, 0-9 and "-"');
   for (const k of ['title', 'titleFr', 'place']) if (!str(l[k])) err(`missing "${k}"`);
   if (l.date && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(l.date)) err('"date" must look like 2026-09-15 (or 2026-09)');
-  const LANDSCAPES = ['countryside', 'city', 'sea', 'mountain', 'desert', 'forest', 'island', 'snow', 'jungle', 'ofrenda', 'monarchs', 'village', 'souls', 'cocos', 'caribe', 'singing', 'fireice', 'fanbird'];
+  const LANDSCAPES = ['countryside', 'city', 'sea', 'mountain', 'desert', 'forest', 'island', 'snow', 'jungle', 'ofrenda', 'monarchs', 'village', 'souls', 'cocos', 'caribe', 'singing', 'fireice', 'fanbird', 'cloudatlas', 'sheepsky', 'worldclouds'];
   if (l.landscape && !LANDSCAPES.includes(l.landscape)) err(`"landscape" must be one of: ${LANDSCAPES.join(', ')}`);
   for (const k of ['cover']) if (l[k] && !(await exists(l[k]))) err(`${k} file not found: ${l[k]}`);
 
@@ -59,6 +59,11 @@ async function check(file, l) {
         if (!str(ex.question) || !Array.isArray(ex.options) || ex.options.length < 2) err(`${at}: needs "question" and 2+ "options"`);
         else if (!Number.isInteger(ex.answer) || ex.answer < 0 || ex.answer >= ex.options.length) err(`${at}: "answer" must be the index of the right option`);
         break;
+      case 'picture':
+        if (!str(ex.image) || !(await exists(ex.image))) err(`${at}: "image" not found: ${ex.image}`);
+        if (!Array.isArray(ex.options) || ex.options.length < 2) err(`${at}: needs 2+ "options"`);
+        else if (!Number.isInteger(ex.answer) || ex.answer < 0 || ex.answer >= ex.options.length) err(`${at}: "answer" must be the index of the right option`);
+        break;
       case 'truefalse':
         if (!str(ex.statement) || typeof ex.answer !== 'boolean') err(`${at}: needs "statement" and boolean "answer"`);
         break;
@@ -70,7 +75,7 @@ async function check(file, l) {
         if (!str(ex.fr) || !str(ex.es)) err(`${at}: needs "fr" and "es"`);
         break;
       default:
-        err(`${at}: unknown type (use choice, truefalse, fill or translate)`);
+        err(`${at}: unknown type (use choice, picture, truefalse, fill or translate)`);
     }
   }
   if (!(l.exercises || []).length) warn('no exercises');

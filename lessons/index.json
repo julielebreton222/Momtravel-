@@ -1,5 +1,44 @@
 [
   {
+    "id": "2026-11-nubes-3-mundo",
+    "title": "Nubes del mundo",
+    "titleFr": "Nuages du monde",
+    "titleEn": "Clouds of the world",
+    "place": "Le monde entier",
+    "placeEn": "Around the world",
+    "date": "2026-11-07",
+    "landscape": "worldclouds",
+    "cover": "lessons/media/2026-11-nubes-3-mundo/xiangyun.jpg",
+    "summaryFr": "Ce que les nuages veulent dire en Chine, en Nouvelle-Zélande, chez les Aztèques, dans la Bible et chez les peintres.",
+    "summaryEn": "What clouds mean in China, New Zealand, to the Aztecs, in the Bible and to painters."
+  },
+  {
+    "id": "2026-11-nubes-2-refranes",
+    "title": "Leer el cielo",
+    "titleFr": "Lire le ciel",
+    "titleEn": "Reading the sky",
+    "place": "Espagne",
+    "placeEn": "Spain",
+    "date": "2026-11-07",
+    "landscape": "sheepsky",
+    "cover": "lessons/media/2026-11-nubes-2-refranes/aborregado.jpg",
+    "summaryFr": "Les dictons espagnols qui prédisent la pluie en regardant les nuages, et les expressions où l'on « est dans les nuages ».",
+    "summaryEn": "The Spanish sayings that predict rain from the clouds, and the expressions where you're “in the clouds”."
+  },
+  {
+    "id": "2026-11-nubes-1-nombres",
+    "title": "Los nombres de las nubes",
+    "titleFr": "Le nom des nuages",
+    "titleEn": "The names of the clouds",
+    "place": "Le ciel",
+    "placeEn": "The sky",
+    "date": "2026-11-07",
+    "landscape": "cloudatlas",
+    "cover": "lessons/media/2026-11-nubes-1-nombres/cumulos.jpg",
+    "summaryFr": "Comment un pharmacien anglais a donné un nom aux nuages, et les dix familles de nuages, de la plus haute à la plus basse.",
+    "summaryEn": "How an English pharmacist gave the clouds their names, and the ten cloud families, from highest to lowest."
+  },
+  {
     "id": "2026-11-costa-rica-pajaro-misterioso",
     "title": "El pájaro misterioso",
     "titleFr": "L'oiseau mystère",

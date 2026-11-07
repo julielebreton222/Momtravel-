@@ -1,0 +1,416 @@
+{
+  "id": "2026-11-nubes-3-mundo",
+  "title": "Nubes del mundo",
+  "titleFr": "Nuages du monde",
+  "titleEn": "Clouds of the world",
+  "place": "Le monde entier",
+  "placeEn": "Around the world",
+  "date": "2026-11-07",
+  "landscape": "worldclouds",
+  "level": "B1",
+  "cover": "lessons/media/2026-11-nubes-3-mundo/xiangyun.jpg",
+  "summaryFr": "Ce que les nuages veulent dire en Chine, en Nouvelle-Zélande, chez les Aztèques, dans la Bible et chez les peintres.",
+  "summaryEn": "What clouds mean in China, New Zealand, to the Aztecs, in the Bible and to painters.",
+  "story": [
+    {
+      "sentences": [
+        {
+          "es": "Mamá, en esta última carta sobre las nubes, viajamos por el mundo y por la historia.",
+          "fr": "Maman, dans cette dernière lettre sur les nuages, on voyage à travers le monde et à travers l'histoire.",
+          "en": "Mom, in this last letter about clouds, we travel across the world and through history."
+        },
+        {
+          "es": "Porque en todas las culturas, las nubes son mucho más que agua en el cielo.",
+          "fr": "Parce que dans toutes les cultures, les nuages sont bien plus que de l'eau dans le ciel.",
+          "en": "Because in every culture, clouds are much more than water in the sky."
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "es": "En China, las xiangyun son nubes de buena suerte.",
+          "fr": "En Chine, les xiangyun sont des nuages porte-bonheur.",
+          "en": "In China, xiangyun are lucky clouds."
+        },
+        {
+          "es": "Son nubes en espiral que aparecen en la seda, en los palacios y en la ropa de los emperadores.",
+          "fr": "Ce sont des nuages en spirale qui apparaissent sur la soie, dans les palais et sur les vêtements des empereurs.",
+          "en": "They are spiral clouds that appear on silk, in palaces and on emperors' robes."
+        },
+        {
+          "es": "Simbolizan el cielo, la felicidad y la vida eterna.",
+          "fr": "Ils symbolisent le ciel, le bonheur et la vie éternelle.",
+          "en": "They stand for heaven, happiness and eternal life."
+        },
+        {
+          "es": "Más tarde viajaron a Japón, donde las llaman zuiun.",
+          "fr": "Plus tard, ils ont voyagé jusqu'au Japon, où on les appelle zuiun.",
+          "en": "Later they travelled to Japan, where they are called zuiun."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-3-mundo/xiangyun.jpg",
+      "caption": "Des xiangyun tissés dans la soie (Chine, Metropolitan Museum).",
+      "captionEn": "Xiangyun woven into silk (China, Metropolitan Museum).",
+      "credit": "The Metropolitan Museum of Art",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:MET_RT665.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "En Nueva Zelanda, el nombre maorí del país es Aotearoa, que se suele traducir como «la tierra de la larga nube blanca».",
+          "fr": "En Nouvelle-Zélande, le nom maori du pays est Aotearoa, qu'on traduit souvent par « le pays du long nuage blanc ».",
+          "en": "In New Zealand, the Māori name of the country is Aotearoa, usually translated as “the land of the long white cloud”."
+        },
+        {
+          "es": "Según la leyenda, el navegante Kupe cruzaba el océano cuando su mujer vio una nube larga en el horizonte.",
+          "fr": "Selon la légende, le navigateur Kupe traversait l'océan quand sa femme a vu un long nuage à l'horizon.",
+          "en": "According to legend, the navigator Kupe was crossing the ocean when his wife saw a long cloud on the horizon."
+        },
+        {
+          "es": "Una nube así quería decir que había tierra debajo.",
+          "fr": "Un nuage comme ça voulait dire qu'il y avait une terre en dessous.",
+          "en": "A cloud like that meant there was land beneath it."
+        },
+        {
+          "es": "Los expertos no saben con seguridad el sentido original del nombre, pero la historia es preciosa.",
+          "fr": "Les spécialistes ne connaissent pas avec certitude le sens d'origine du nom, mais l'histoire est magnifique.",
+          "en": "Experts don't know the original meaning of the name for sure, but the story is beautiful."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-3-mundo/aotearoa.jpg",
+      "caption": "La Nouvelle-Zélande vue de l'espace, sous ses longs nuages blancs.",
+      "captionEn": "New Zealand seen from space, under its long white clouds.",
+      "credit": "NASA / MODIS",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:New_Zealand_23_October_2002.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "En México, los aztecas rezaban a Tlaloc, el dios de la lluvia.",
+          "fr": "Au Mexique, les Aztèques priaient Tlaloc, le dieu de la pluie.",
+          "en": "In Mexico, the Aztecs prayed to Tlaloc, the god of rain."
+        },
+        {
+          "es": "A menudo lo pintaban con la cara oscura, como las nubes de tormenta que traen el agua.",
+          "fr": "On le peignait souvent avec le visage sombre, comme les nuages d'orage qui apportent l'eau.",
+          "en": "He was often painted with a dark face, like the storm clouds that bring water."
+        },
+        {
+          "es": "Para un pueblo que vivía del maíz, una nube era una promesa.",
+          "fr": "Pour un peuple qui vivait du maïs, un nuage était une promesse.",
+          "en": "For a people who lived on maize, a cloud was a promise."
+        },
+        {
+          "es": "Lo mismo pasa con los hopi, en Arizona: en sus ceremonias hay nubes y lluvia por todas partes, porque en el desierto el agua es lo que más importa.",
+          "fr": "C'est pareil chez les Hopis, en Arizona : dans leurs cérémonies, il y a des nuages et de la pluie partout, parce que dans le désert, l'eau est ce qui compte le plus.",
+          "en": "The same goes for the Hopi in Arizona: their ceremonies are full of clouds and rain, because in the desert water is what matters most."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-3-mundo/tlaloc.jpg",
+      "caption": "Tlaloc, dans le Codex Ríos (XVIe siècle).",
+      "captionEn": "Tlaloc, in the Codex Ríos (16th century).",
+      "credit": "Codex Ríos",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:Tlaloc%2C_Codex_Rios%2C_p.20r.JPG"
+    },
+    {
+      "sentences": [
+        {
+          "es": "En la Biblia, Dios guía a los hebreos por el desierto con una columna de nube durante el día y una de fuego durante la noche.",
+          "fr": "Dans la Bible, Dieu guide les Hébreux dans le désert avec une colonne de nuée le jour et une colonne de feu la nuit.",
+          "en": "In the Bible, God guides the Hebrews through the desert with a pillar of cloud by day and a pillar of fire by night."
+        },
+        {
+          "es": "Y en la antigua Grecia, a Zeus, el rey de los dioses, lo llamaban «el que reúne las nubes».",
+          "fr": "Et dans la Grèce antique, Zeus, le roi des dieux, on l'appelait « celui qui rassemble les nuages ».",
+          "en": "And in ancient Greece, Zeus, king of the gods, was called “the cloud-gatherer”."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-3-mundo/columna.jpg",
+      "caption": "Les Hébreux suivent la colonne de nuée (William West, XIXe siècle).",
+      "captionEn": "The Hebrews follow the pillar of cloud (William West, 19th century).",
+      "credit": "William West, The Metropolitan Museum of Art",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Column_of_Oriental_Travelers_Scattered_by_a_Dust_Storm_%28The_Israelites_Passing_through_the_Wilderness_Preceded_by_the_Pillar_of_Clouds%29_MET_DP805116.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Mucho después, en Inglaterra, el pintor John Constable salía al campo para pintar el cielo, nube tras nube.",
+          "fr": "Bien plus tard, en Angleterre, le peintre John Constable sortait dans la campagne pour peindre le ciel, nuage après nuage.",
+          "en": "Much later, in England, the painter John Constable went out into the countryside to paint the sky, cloud after cloud."
+        },
+        {
+          "es": "Detrás de sus cuadros escribía la fecha, la hora y el viento que hacía.",
+          "fr": "Au dos de ses tableaux, il écrivait la date, l'heure et le vent qu'il faisait.",
+          "en": "On the back of his paintings he wrote the date, the time and the wind."
+        },
+        {
+          "es": "En Alemania, Caspar David Friedrich pintó a un viajero que mira un mar de niebla desde lo alto de una montaña.",
+          "fr": "En Allemagne, Caspar David Friedrich a peint un voyageur qui regarde une mer de brouillard du haut d'une montagne.",
+          "en": "In Germany, Caspar David Friedrich painted a traveller looking out over a sea of fog from a mountaintop."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-3-mundo/constable.jpg",
+      "caption": "Une étude de nuages de John Constable (1822).",
+      "captionEn": "A cloud study by John Constable (1822).",
+      "credit": "John Constable",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Cloud_Study_-_Google_Art_Project_%282427780%29.jpg"
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-3-mundo/friedrich.jpg",
+      "caption": "Caspar David Friedrich, Le Voyageur contemplant une mer de nuages (vers 1818).",
+      "captionEn": "Caspar David Friedrich, Wanderer above the Sea of Fog (c. 1818).",
+      "credit": "Caspar David Friedrich",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Al final, todos hacemos lo mismo: levantamos la cabeza y buscamos un sentido en las nubes.",
+          "fr": "Au fond, on fait tous la même chose : on lève la tête et on cherche un sens dans les nuages.",
+          "en": "In the end, we all do the same thing: we look up and search for meaning in the clouds."
+        },
+        {
+          "es": "Y tú, mamá, ¿qué ves en ellas?",
+          "fr": "Et toi, maman, qu'est-ce que tu y vois ?",
+          "en": "And you, Mom, what do you see in them?"
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "es": "la suerte",
+      "fr": "la chance",
+      "en": "luck",
+      "note": "¡Buena suerte! = Bonne chance !",
+      "noteEn": "¡Buena suerte! = Good luck!"
+    },
+    {
+      "es": "la seda",
+      "fr": "la soie",
+      "en": "silk"
+    },
+    {
+      "es": "el emperador",
+      "match": "emperadores",
+      "fr": "l'empereur",
+      "en": "emperor"
+    },
+    {
+      "es": "la leyenda",
+      "fr": "la légende",
+      "en": "legend"
+    },
+    {
+      "es": "el navegante",
+      "fr": "le navigateur",
+      "en": "navigator"
+    },
+    {
+      "es": "debajo",
+      "fr": "en dessous",
+      "en": "underneath, beneath"
+    },
+    {
+      "es": "rezar",
+      "match": "rezaban",
+      "fr": "prier",
+      "en": "to pray"
+    },
+    {
+      "es": "la promesa",
+      "fr": "la promesse",
+      "en": "promise"
+    },
+    {
+      "es": "la columna",
+      "fr": "la colonne",
+      "en": "pillar, column"
+    },
+    {
+      "es": "reunir",
+      "match": "reúne",
+      "fr": "rassembler, réunir",
+      "en": "to gather",
+      "note": "Attention à l'accent : reúno, reúnes, reúne.",
+      "noteEn": "Watch the accent: reúno, reúnes, reúne."
+    },
+    {
+      "es": "el cuadro",
+      "match": "cuadros",
+      "fr": "le tableau",
+      "en": "painting",
+      "note": "Aussi « le carreau » : una camisa de cuadros = une chemise à carreaux.",
+      "noteEn": "Also “check”: una camisa de cuadros = a checked shirt."
+    },
+    {
+      "es": "levantar la cabeza",
+      "match": "levantamos la cabeza",
+      "fr": "lever la tête",
+      "en": "to look up (lift your head)"
+    },
+    {
+      "es": "el sentido",
+      "fr": "le sens",
+      "en": "meaning, sense"
+    }
+  ],
+  "grammar": {
+    "title": "Relier les phrases : que, donde, lo que, el que",
+    "titleEn": "Linking sentences: que, donde, lo que, el que",
+    "explanation": "« Que » relie une phrase à un nom, pour les choses comme pour les personnes : « nubes en espiral que aparecen en la seda » (des nuages qui apparaissent…), « un viajero que mira un mar de niebla ». En espagnol, « que » remplace à la fois le « qui » et le « que » français.\n\n« Donde » remplace « où » pour un lieu : « Japón, donde las llaman zuiun ».\n\n« Lo que » veut dire « ce qui / ce que » : « el agua es lo que más importa » (l'eau est ce qui compte le plus).\n\nEt « el que / la que » veut dire « celui qui / celle qui » : « el que reúne las nubes » (celui qui rassemble les nuages).",
+    "explanationEn": "“Que” links a sentence to a noun, for things and people alike: “nubes en espiral que aparecen en la seda” (spiral clouds that appear…), “un viajero que mira un mar de niebla” (a traveller who looks…). It covers both “who” and “that/which”.\n\n“Donde” means “where” for a place: “Japón, donde las llaman zuiun”.\n\n“Lo que” means “what / the thing that”: “el agua es lo que más importa” (water is what matters most).\n\nAnd “el que / la que” means “the one who”: “el que reúne las nubes” (the one who gathers the clouds).",
+    "examples": [
+      {
+        "es": "Son nubes en espiral que aparecen en la seda.",
+        "fr": "Ce sont des nuages en spirale qui apparaissent sur la soie. (que = qui)",
+        "en": "They are spiral clouds that appear on silk. (que)"
+      },
+      {
+        "es": "Más tarde viajaron a Japón, donde las llaman zuiun.",
+        "fr": "Plus tard, ils sont arrivés au Japon, où on les appelle zuiun. (donde = où)",
+        "en": "Later they travelled to Japan, where they are called zuiun. (donde)"
+      },
+      {
+        "es": "En el desierto el agua es lo que más importa.",
+        "fr": "Dans le désert, l'eau est ce qui compte le plus. (lo que = ce qui)",
+        "en": "In the desert water is what matters most. (lo que)"
+      },
+      {
+        "es": "Lo llamaban «el que reúne las nubes».",
+        "fr": "On l'appelait « celui qui rassemble les nuages ». (el que = celui qui)",
+        "en": "They called him “the one who gathers the clouds”. (el que)"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-3-mundo/quiz-tlaloc.jpg",
+      "question": "¿Quién es este dios de la lluvia?",
+      "options": [
+        "Zeus",
+        "Tlaloc",
+        "Kupe"
+      ],
+      "answer": 1,
+      "explanation": "Tlaloc, le dieu aztèque de la pluie, avec son visage sombre (ici dans le Codex Borgia).",
+      "explanationEn": "Tlaloc, the Aztec rain god, with his dark face (here in the Codex Borgia).",
+      "credit": "Codex Borgia",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:Tlaloc_Codex_Borgia.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-3-mundo/quiz-constable.jpg",
+      "question": "¿Qué pintor inglés pintaba así el cielo, nube tras nube?",
+      "options": [
+        "Caspar David Friedrich",
+        "Luke Howard",
+        "John Constable"
+      ],
+      "answer": 2,
+      "explanation": "John Constable. (Friedrich était allemand, et Luke Howard était pharmacien !)",
+      "explanationEn": "John Constable. (Friedrich was German, and Luke Howard was a pharmacist!)",
+      "credit": "John Constable",
+      "license": "PD",
+      "source": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Cloud_Study_-_Google_Art_Project_%282439347%29.jpg"
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué simbolizan las xiangyun en China?",
+      "options": [
+        "La buena suerte y la felicidad",
+        "La guerra",
+        "El invierno"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Según la leyenda, ¿qué vio la mujer de Kupe en el horizonte?",
+      "options": [
+        "Un pájaro enorme",
+        "Una nube larga",
+        "Una estrella"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "truefalse",
+      "statement": "En la Biblia, la columna de nube guiaba a los hebreos durante la noche.",
+      "answer": false,
+      "explanation": "La nuée le jour, le feu la nuit.",
+      "explanationEn": "Cloud by day, fire by night."
+    },
+    {
+      "type": "truefalse",
+      "statement": "Constable escribía la fecha y el viento detrás de sus cuadros.",
+      "answer": true
+    },
+    {
+      "type": "fill",
+      "sentence": "Viajaron a Japón, ___ las llaman zuiun.",
+      "options": [
+        "donde",
+        "que",
+        "lo que"
+      ],
+      "answer": "donde",
+      "explanation": "Un lieu → donde (où).",
+      "explanationEn": "A place → donde (where)."
+    },
+    {
+      "type": "fill",
+      "sentence": "En el desierto, el agua es ___ más importa.",
+      "options": [
+        "lo que",
+        "donde",
+        "el cual"
+      ],
+      "answer": "lo que",
+      "explanation": "« ce qui » → lo que.",
+      "explanationEn": "“what” → lo que."
+    },
+    {
+      "type": "fill",
+      "sentence": "Tlaloc es el dios ___ trae la lluvia.",
+      "options": [
+        "que",
+        "donde",
+        "lo que"
+      ],
+      "answer": "que",
+      "explanation": "Après un nom (el dios) → que.",
+      "explanationEn": "After a noun (el dios) → que."
+    },
+    {
+      "type": "translate",
+      "fr": "Le nuage que j'aime le plus, c'est le cumulus.",
+      "en": "The cloud I like best is the cumulus.",
+      "es": "La nube que más me gusta es el cúmulo."
+    }
+  ],
+  "reply": {
+    "prompt": "Mamá, ¿hay un cielo, una nube o un cuadro que recuerdas especialmente? Cuéntame lo que viste y dónde estabas.",
+    "promptFr": "Y a-t-il un ciel, un nuage ou un tableau dont tu te souviens particulièrement ? Raconte-moi ce que tu as vu et où tu étais.",
+    "promptEn": "Is there a sky, a cloud or a painting you remember especially well? Tell me what you saw and where you were."
+  }
+}

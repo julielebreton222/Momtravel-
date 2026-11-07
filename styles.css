@@ -141,6 +141,9 @@ button.stop:focus-visible .medal { box-shadow: 0 0 0 3px var(--gold), var(--cut-
 @keyframes twinkle { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
 @keyframes drift { 0% { transform: translate(0, 0); } 50% { transform: translate(6px, -8px); } 100% { transform: translate(0, 0); } }
 .twinkle { animation: twinkle 3s ease-in-out infinite; }
+@keyframes fall { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(70px); opacity: 0; } }
+.rain { animation: fall 1.3s linear infinite; }
+.cloud-drift { animation: drift 9s ease-in-out infinite; }
 .firefly { animation: drift 5s ease-in-out infinite, twinkle 3s ease-in-out infinite; }
 .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 1.1s ease-in-out infinite; }
 @keyframes flicker { 0%, 100% { transform: scale(1, 1); } 35% { transform: scale(.88, 1.12); } 70% { transform: scale(1.06, .94); } }
@@ -207,6 +210,13 @@ button.stop:focus-visible .medal { box-shadow: 0 0 0 3px var(--gold), var(--cut-
 .story figure { margin: 22px 0; }
 .story figure img { border-radius: 4px; box-shadow: var(--cut-lg); }
 .story figcaption { color: var(--muted); font-size: .85rem; margin-top: 8px; text-align: center; font-style: italic; }
+.story figure img { max-height: 62vh; width: auto; margin: 0 auto; }
+.story figure.small img { width: 150px; margin: 0 auto; }
+.credit { display: block; font-style: normal; font-size: .72rem; margin-top: 3px; opacity: .8; }
+.credit a { color: inherit; }
+.exercise .pic { margin: 0 0 12px; }
+.exercise .pic img { width: 100%; height: 240px; object-fit: contain; background: var(--paper); border-radius: 4px; box-shadow: var(--cut); display: block; }
+.exercise .pic figcaption { color: var(--muted); text-align: right; }
 .s { cursor: pointer; border-radius: 3px; padding: 1px 0; transition: background .15s; }
 .s:hover { background: var(--paper-2); }
 .s.active, .s.speaking { background: var(--gold-soft); }

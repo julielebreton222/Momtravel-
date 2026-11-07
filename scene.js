@@ -410,6 +410,85 @@ const PaperScene = (() => {
     },
   });
 
+  // Cloud helpers for the three cloud lessons.
+  const wisp = (x, y, len, bend, w = 2.4, col = '#ffffff') => `<path d="M ${x} ${y} q ${f(len * 0.5)} ${f(-bend)} ${len} ${f(-bend * 0.4)}" stroke="${col}" stroke-width="${w}" fill="none" stroke-linecap="round" opacity=".9"/>`;
+  const puff = (x, y, r, fill = '#fdfbf4') => `<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${fill}"/>`;
+  const fleece = (x0, y0, cols, rows, gap, r, fill) => {
+    let g = '';
+    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) {
+      g += puff(x0 + i * gap + (j % 2) * gap * 0.5 + (rnd() - 0.5) * 4, y0 + j * gap * 0.7 + (rnd() - 0.5) * 3, r * (0.75 + rnd() * 0.4), fill);
+    }
+    return `<g ${CUT}>${g}</g>`;
+  };
+  const thunderhead = (x, base) => {
+    let g = `<path d="M ${x - 78} ${base - 178} Q ${x - 10} ${base - 200} ${x + 82} ${base - 180} Q ${x + 40} ${base - 166} ${x + 26} ${base - 150} L ${x - 24} ${base - 150} Q ${x - 40} ${base - 166} ${x - 78} ${base - 178} Z" fill="#eef0f2"/>`;
+    const tower = [[0, -20, 34], [-22, -10, 26], [24, -12, 26], [-14, -48, 26], [14, -56, 27], [-6, -86, 25], [12, -108, 22], [-8, -126, 21], [6, -146, 20]];
+    for (const [dx, dy, r] of tower) g += puff(x + dx, base + dy, r, '#f6f3ee');
+    g += `<ellipse cx="${x}" cy="${base - 2}" rx="50" ry="14" fill="#8e98aa"/>`;
+    return `<g ${CUT}>${g}</g>`;
+  };
+  const sheep = (x, base, s = 1, flip = false) => `<g ${CUT} transform="translate(${x} ${base}) scale(${flip ? -s : s} ${s})">
+    <rect x="-9" y="-6" width="3" height="8" fill="#3b3330"/><rect x="5" y="-6" width="3" height="8" fill="#3b3330"/>
+    <circle cx="-7" cy="-13" r="7" fill="#fbf7ee"/><circle cx="2" cy="-15" r="8" fill="#fbf7ee"/><circle cx="9" cy="-12" r="6" fill="#fbf7ee"/><ellipse cx="0" cy="-10" rx="13" ry="7" fill="#fbf7ee"/>
+    <ellipse cx="16" cy="-15" rx="5" ry="4" fill="#3b3330"/></g>`;
+  const umbrella = (x, base) => `<g ${CUT}><path d="M ${x} ${base} v -34 m 0 34 q 0 6 -6 6" stroke="#3b2f2a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M ${x - 24} ${base - 32} Q ${x} ${base - 62} ${x + 24} ${base - 32} q -6 -5 -12 0 q -6 -5 -12 0 q -6 -5 -12 0 q -6 -5 -12 0 Z" fill="#e2725b"/></g>`;
+  const curl = (x, y, sc, fill, line = '#a8462f') => `<g ${CUT} transform="translate(${x} ${y}) scale(${sc})">
+    <path d="M -46 12 Q -50 -10 -30 -14 Q -26 -34 -6 -32 Q 6 -48 26 -36 Q 46 -36 44 -14 Q 58 -4 46 12 Z" fill="${fill}"/>
+    <g fill="none" stroke="${line}" stroke-width="2.6" stroke-linecap="round">
+      <path d="M -30 2 q 0 -12 12 -12 q 10 0 10 9 q 0 6 -6 6 q -5 0 -5 -4"/>
+      <path d="M 6 -6 q 0 -14 14 -14 q 12 0 12 10 q 0 7 -7 7 q -6 0 -6 -5"/>
+      <path d="M 46 12 q 20 2 26 -8 q 4 -9 -4 -11"/></g></g>`;
+  const stepCloud = (x, y, s, fill) => `<path ${CUT} transform="translate(${x} ${y}) scale(${s})" fill="${fill}"
+    d="M -36 0 v -10 h 12 v -10 h 12 v -10 h 24 v 10 h 12 v 10 h 12 v 10 Z"/>`;
+
+  Object.assign(PAINT, {
+    // Lesson "Los nombres de las nubes": a sky sorted by height, high wisps to low cumulus.
+    cloudatlas: (y, sx) => {
+      const o = side(sx);
+      const far = sx > 200 ? 20 : 220;
+      let high = '';
+      for (let i = 0; i < 5; i++) high += wisp(far + i * 30, y + 70 + i * 6, 60, 18 + i * 3);
+      const lx = sx > 200 ? 320 : 80;
+      live += `<g class="cloud-drift" fill="#fdfbf4" opacity=".95"><ellipse cx="${lx}" cy="${y + 230}" rx="30" ry="11"/><circle cx="${lx - 11}" cy="${y + 223}" r="12"/><circle cx="${lx + 8}" cy="${y + 219}" r="15"/></g>`;
+      return cloudBank(y, B(y), 'url(#skyblue)')
+        + `<g ${CUT}>${high}</g>`
+        + fleece(far + 10, y + 160, 5, 2, 26, 9, '#fbf8f0')
+        + thunderhead(o.a + 10, y + 380)
+        + cloud(o.b + 40, y + 300, 0.75)
+        + wave(y + 360, 12, 0.02, 2, B(y), '#8fbf7f')
+        + wave(y + 405, 9, 0.03, 4, B(y), '#76a96b');
+    },
+    // Lesson "Leer el cielo": a fleecy sky over a sheep meadow, and rain coming on the far side.
+    sheepsky: (y, sx) => {
+      const o = side(sx);
+      let rain = '';
+      for (let i = 0; i < 9; i++) rain += `<path class="rain" style="animation-delay:${f(rnd() * 1.2)}s" d="M ${f(o.a - 30 + i * 9)} ${f(y + 228 + rnd() * 16)} l -5 16" stroke="#7d8fa8" stroke-width="2" stroke-linecap="round"/>`;
+      live += rain;
+      return cloudBank(y, B(y), 'url(#skyblue)')
+        + fleece(o.a - 60, y + 70, 6, 3, 26, 10, '#fdfbf4')
+        + `<g ${CUT} fill="#59657a"><ellipse cx="${o.a + 5}" cy="${y + 215}" rx="58" ry="20"/><circle cx="${o.a - 20}" cy="${y + 200}" r="22"/><circle cx="${o.a + 18}" cy="${y + 192}" r="28"/></g>`
+        + wave(y + 280, 16, 0.016, 1, B(y), '#b9d48f')
+        + wave(y + 340, 12, 0.022, 3, B(y), '#9cc47a')
+        + sheep(o.a - 30, y + 392, 1.3) + sheep(o.b, y + 405, 1.1, true) + sheep(o.a + 30, y + 420, 1)
+        + umbrella(o.b - 5, y + 365)
+        + wave(y + 430, 8, 0.03, 5, B(y), '#86b56a');
+    },
+    // Lesson "Nubes del mundo": golden xiangyun curls, a long white cloud over an island, stepped clouds.
+    worldclouds: (y, sx) => {
+      const o = side(sx);
+      const far = sx > 200 ? 30 : 230;
+      return cloudBank(y, B(y), 'url(#dusk)')
+        + curl(far + 70, y + 95, 1.1, '#f6d27a') + curl(o.a + 5, y + 160, 0.75, '#f3b28a', '#c4553d')
+        + stepCloud(o.b - 10, y + 240, 1.1, '#f4eee4') + stepCloud(far + 110, y + 215, 0.8, '#fbe3a6')
+        + `<g ${CUT}><rect x="${o.a - 75}" y="${y + 268}" width="170" height="14" rx="7" fill="#fdfbf4"/></g>`
+        + wave(y + 300, 6, 0.04, 1, B(y), '#4fa9b0')
+        + `<path ${CUT} d="M ${o.a - 60} ${y + 318} Q ${o.a - 20} ${y + 285} ${o.a + 15} ${y + 300} Q ${o.a + 50} ${y + 290} ${o.a + 80} ${y + 318} Z" fill="#4d8a4a"/>`
+        + wave(y + 340, 7, 0.045, 3, B(y), '#2f8b98')
+        + wave(y + 410, 8, 0.04, 5, B(y), '#36567a');
+    },
+  });
+
   const CYCLE = ['island', 'jungle', 'sea', 'mountain', 'countryside', 'city', 'desert', 'forest', 'snow'];
 
   function build(lessons) {
@@ -426,6 +505,7 @@ const PaperScene = (() => {
     let art = `<defs>
       <filter id="cut" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#14201a" flood-opacity=".28"/></filter>
       <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dcc0"/><stop offset="1" stop-color="#cfe6e4"/></linearGradient>
+      <linearGradient id="skyblue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fcde6"/><stop offset="1" stop-color="#d7ecf0"/></linearGradient>
       <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b28a"/><stop offset=".55" stop-color="#ee9478"/><stop offset="1" stop-color="#d9746a"/></linearGradient>
       <linearGradient id="violet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a77f"/><stop offset=".6" stop-color="#b9708a"/><stop offset="1" stop-color="#6e4a7a"/></linearGradient>
       <linearGradient id="souls" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5a86"/><stop offset=".5" stop-color="#3f3f6b"/><stop offset="1" stop-color="#232b4d"/></linearGradient>

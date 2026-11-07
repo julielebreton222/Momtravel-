@@ -1,0 +1,388 @@
+{
+  "id": "2026-11-nubes-2-refranes",
+  "title": "Leer el cielo",
+  "titleFr": "Lire le ciel",
+  "titleEn": "Reading the sky",
+  "place": "Espagne",
+  "placeEn": "Spain",
+  "date": "2026-11-07",
+  "landscape": "sheepsky",
+  "level": "B1",
+  "cover": "lessons/media/2026-11-nubes-2-refranes/aborregado.jpg",
+  "summaryFr": "Les dictons espagnols qui prédisent la pluie en regardant les nuages, et les expressions où l'on « est dans les nuages ».",
+  "summaryEn": "The Spanish sayings that predict rain from the clouds, and the expressions where you're “in the clouds”.",
+  "story": [
+    {
+      "sentences": [
+        {
+          "es": "Mamá, antes de los satélites y de la televisión, la gente miraba el cielo para saber qué tiempo iba a hacer.",
+          "fr": "Maman, avant les satellites et la télévision, les gens regardaient le ciel pour savoir quel temps il allait faire.",
+          "en": "Mom, before satellites and television, people looked at the sky to know what the weather would be."
+        },
+        {
+          "es": "De esas observaciones nacieron muchos refranes.",
+          "fr": "De ces observations sont nés beaucoup de dictons.",
+          "en": "Many sayings were born from those observations."
+        },
+        {
+          "es": "En España hay uno muy famoso: «Cielo aborregado, a los tres días suelo mojado».",
+          "fr": "En Espagne, il y en a un très célèbre : « Ciel moutonné, trois jours après sol mouillé ».",
+          "en": "In Spain there is a very famous one: “Fleecy sky, three days later wet ground.”"
+        },
+        {
+          "es": "Un cielo aborregado está lleno de nubecitas blancas y redondas, como un rebaño de ovejas.",
+          "fr": "Un ciel moutonné est plein de petits nuages blancs et ronds, comme un troupeau de moutons.",
+          "en": "A fleecy sky is full of little round white clouds, like a flock of sheep."
+        },
+        {
+          "es": "Los científicos las llaman altocúmulos.",
+          "fr": "Les scientifiques les appellent des altocumulus.",
+          "en": "Scientists call them altocumulus."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-2-refranes/aborregado.jpg",
+      "caption": "Un « cielo aborregado » : des altocumulus en petits flocons.",
+      "captionEn": "A “cielo aborregado”: altocumulus in little tufts.",
+      "credit": "Daniele Brundu",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Altocumulus_castellanus_undulatus%2C_Altocumulus_floccus_and_Cirrocumulus_floccus.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "¿Y es verdad? Muchas veces, sí.",
+          "fr": "Et est-ce que c'est vrai ? Souvent, oui.",
+          "en": "And is it true? Often, yes."
+        },
+        {
+          "es": "Estas nubes suelen llegar antes de un cambio de tiempo.",
+          "fr": "Ces nuages arrivent souvent avant un changement de temps.",
+          "en": "These clouds often arrive before a change in the weather."
+        },
+        {
+          "es": "Si el cielo se llena de ovejas, lloverá en unos días.",
+          "fr": "Si le ciel se remplit de moutons, il pleuvra dans quelques jours.",
+          "en": "If the sky fills with sheep, it will rain in a few days."
+        },
+        {
+          "es": "Pero los tres días no son una regla: en otros pueblos dicen cuatro, ¡y en Navarra dicen cuarenta!",
+          "fr": "Mais les trois jours ne sont pas une règle : dans d'autres villages on dit quatre, et en Navarre on dit quarante !",
+          "en": "But the three days are not a rule: other villages say four, and in Navarre they say forty!"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "es": "Otro refrán dice: «Cielo empedrado, suelo mojado».",
+          "fr": "Un autre dicton dit : « Ciel pavé, sol mouillé ».",
+          "en": "Another saying goes: “Cobbled sky, wet ground.”"
+        },
+        {
+          "es": "Aquí las nubecitas son todavía más pequeñas, como las piedras de una calle antigua.",
+          "fr": "Ici, les petits nuages sont encore plus petits, comme les pavés d'une vieille rue.",
+          "en": "Here the little clouds are even smaller, like the stones of an old street."
+        },
+        {
+          "es": "En Galicia lo dicen en gallego: «Ceo empedrado, chan mollado».",
+          "fr": "En Galice, on le dit en galicien : « Ceo empedrado, chan mollado ».",
+          "en": "In Galicia they say it in Galician: “Ceo empedrado, chan mollado.”"
+        },
+        {
+          "es": "Y en Sanlúcar de Barrameda, junto al mar, no anuncian lluvia, sino viento: «Cielo empedrado, vendaval declarado».",
+          "fr": "Et à Sanlúcar de Barrameda, au bord de la mer, on n'annonce pas la pluie, mais le vent : « Ciel pavé, coup de vent assuré ».",
+          "en": "And in Sanlúcar de Barrameda, by the sea, they forecast wind, not rain: “Cobbled sky, gale on the way.”"
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-2-refranes/empedrado.jpg",
+      "caption": "Un « cielo empedrado » : des cirrocumulus serrés comme des pavés.",
+      "captionEn": "A “cielo empedrado”: cirrocumulus packed like cobblestones.",
+      "credit": "Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cirrocumulus_20040830.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Las nubes también viven en nuestra manera de hablar.",
+          "fr": "Les nuages vivent aussi dans notre façon de parler.",
+          "en": "Clouds also live in the way we talk."
+        },
+        {
+          "es": "Si alguien no escucha porque está pensando en otra cosa, decimos que «está en las nubes», como en francés.",
+          "fr": "Si quelqu'un n'écoute pas parce qu'il pense à autre chose, on dit qu'il « est dans les nuages », comme en français.",
+          "en": "If someone isn't listening because they're thinking about something else, we say they're “in the clouds”, just like in French."
+        },
+        {
+          "es": "Si algo es carísimo, decimos que los precios «están por las nubes».",
+          "fr": "Si quelque chose est très cher, on dit que les prix « sont au plafond » (littéralement : « dans les nuages »).",
+          "en": "If something is very expensive, we say prices are “sky-high” (literally “up in the clouds”)."
+        },
+        {
+          "es": "Y si alguien habla muy bien de ti, te «pone por las nubes».",
+          "fr": "Et si quelqu'un dit beaucoup de bien de toi, il « te porte aux nues ».",
+          "en": "And if someone speaks very highly of you, they “put you up in the clouds”: they praise you to the skies."
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "es": "Así que ya sabes: si ves ovejas en el cielo, prepara el paraguas para dentro de tres días.",
+          "fr": "Alors tu sais : si tu vois des moutons dans le ciel, prépare ton parapluie pour dans trois jours.",
+          "en": "So now you know: if you see sheep in the sky, get your umbrella ready for three days' time."
+        },
+        {
+          "es": "Y si ves nubes negras y pesadas como estas, no esperes: ¡vuelve a casa!",
+          "fr": "Et si tu vois des nuages noirs et lourds comme ceux-là, n'attends pas : rentre à la maison !",
+          "en": "And if you see heavy black clouds like these, don't wait: go home!"
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-nubes-2-refranes/lluvia.jpg",
+      "caption": "La pluie arrive : il est temps de rentrer.",
+      "captionEn": "The rain is coming: time to go home.",
+      "credit": "Gabriel Picard",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nimbostratus_Forest.jpg"
+    }
+  ],
+  "vocabulary": [
+    {
+      "es": "el refrán",
+      "match": "refranes",
+      "fr": "le dicton, le proverbe",
+      "en": "saying, proverb"
+    },
+    {
+      "es": "el tiempo",
+      "fr": "le temps (la météo)",
+      "en": "weather",
+      "note": "« ¿Qué tiempo hace? » = Quel temps fait-il ? Comme en français, « tiempo » veut dire aussi la durée.",
+      "noteEn": "“¿Qué tiempo hace?” = What's the weather like? “Tiempo” also means time."
+    },
+    {
+      "es": "aborregado",
+      "fr": "moutonné",
+      "en": "fleecy (sky)",
+      "note": "Vient de « borrego », l'agneau.",
+      "noteEn": "From “borrego”, a lamb."
+    },
+    {
+      "es": "mojado",
+      "fr": "mouillé",
+      "en": "wet"
+    },
+    {
+      "es": "el rebaño",
+      "fr": "le troupeau",
+      "en": "flock, herd"
+    },
+    {
+      "es": "la oveja",
+      "match": "ovejas",
+      "fr": "la brebis, le mouton",
+      "en": "sheep",
+      "note": "Une brebis, c'est « una oveja » ; un agneau, « un cordero » ou « un borrego ».",
+      "noteEn": "A ewe is “una oveja”; a lamb is “un cordero” or “un borrego”."
+    },
+    {
+      "es": "soler",
+      "match": "suelen",
+      "fr": "avoir l'habitude de, faire souvent",
+      "en": "to usually (do)",
+      "note": "« Suelen llegar » = ils arrivent d'habitude. Irrégulier : suelo, sueles, suele…",
+      "noteEn": "“Suelen llegar” = they usually arrive. Irregular: suelo, sueles, suele…"
+    },
+    {
+      "es": "empedrado",
+      "fr": "pavé",
+      "en": "cobbled"
+    },
+    {
+      "es": "la piedra",
+      "match": "piedras",
+      "fr": "la pierre",
+      "en": "stone"
+    },
+    {
+      "es": "el vendaval",
+      "fr": "le coup de vent, la tempête",
+      "en": "gale"
+    },
+    {
+      "es": "estar en las nubes",
+      "match": "está en las nubes",
+      "fr": "être dans les nuages, être dans la lune",
+      "en": "to have your head in the clouds"
+    },
+    {
+      "es": "estar por las nubes",
+      "match": "están por las nubes",
+      "fr": "être hors de prix",
+      "en": "to be sky-high (prices)"
+    },
+    {
+      "es": "el paraguas",
+      "fr": "le parapluie",
+      "en": "umbrella",
+      "note": "Para + aguas : « contre les eaux ». Le pluriel est le même : los paraguas.",
+      "noteEn": "Para + aguas: “against the waters”. Same in the plural: los paraguas."
+    },
+    {
+      "es": "pesado",
+      "match": "pesadas",
+      "fr": "lourd",
+      "en": "heavy",
+      "note": "Familier : « ¡Qué pesado! » = Qu'il est pénible !",
+      "noteEn": "Colloquially, “¡Qué pesado!” = What a pain!"
+    }
+  ],
+  "grammar": {
+    "title": "Si + présent → futur ou impératif",
+    "titleEn": "Si + present → future or imperative",
+    "explanation": "Pour une condition réelle (« si tu vois… »), l'espagnol fait comme le français : après « si », on met le présent, jamais le futur. « Si el cielo se llena de ovejas… » (si le ciel se remplit de moutons…).\n\nEnsuite, on dit ce qui va se passer avec le futur : « …lloverá en unos días » (il pleuvra dans quelques jours). Ou on donne un conseil avec l'impératif : « si ves nubes negras, ¡vuelve a casa! ».\n\nOn peut aussi garder le présent des deux côtés pour une vérité générale : « si algo es carísimo, decimos que… ».",
+    "explanationEn": "For a real condition (“if you see…”), Spanish works like English: after “si”, use the present, never the future. “Si el cielo se llena de ovejas…” (if the sky fills with sheep…).\n\nThen say what will happen with the future: “…lloverá en unos días” (it will rain in a few days). Or give advice with the imperative: “si ves nubes negras, ¡vuelve a casa!”.\n\nYou can also keep the present on both sides for a general truth: “si algo es carísimo, decimos que…”.",
+    "examples": [
+      {
+        "es": "Si el cielo se llena de ovejas, lloverá en unos días.",
+        "fr": "Si le ciel se remplit de moutons, il pleuvra dans quelques jours. (si + présent → futur)",
+        "en": "If the sky fills with sheep, it will rain in a few days. (si + present → future)"
+      },
+      {
+        "es": "Si ves ovejas en el cielo, prepara el paraguas.",
+        "fr": "Si tu vois des moutons dans le ciel, prépare ton parapluie. (si + présent → impératif)",
+        "en": "If you see sheep in the sky, get your umbrella ready. (si + present → imperative)"
+      },
+      {
+        "es": "Si ves nubes negras, no esperes: ¡vuelve a casa!",
+        "fr": "Si tu vois des nuages noirs, n'attends pas : rentre ! (impératif)",
+        "en": "If you see black clouds, don't wait: go home! (imperative)"
+      },
+      {
+        "es": "Si algo es carísimo, decimos que los precios están por las nubes.",
+        "fr": "Si quelque chose est très cher, on dit que… (présent → présent : vérité générale)",
+        "en": "If something is very expensive, we say that… (present → present: general truth)"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-2-refranes/quiz-aborregado.jpg",
+      "question": "¿Cómo se llama en España un cielo así?",
+      "options": [
+        "Un cielo despejado",
+        "Un cielo aborregado",
+        "Un cielo de tormenta"
+      ],
+      "answer": 1,
+      "explanation": "Des petits nuages blancs comme des moutons : « cielo aborregado ».",
+      "explanationEn": "Little white clouds like sheep: “cielo aborregado”.",
+      "credit": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Altocumulus_floccus_und_Altocumulus_stratiformis_s%C3%BCdwestlich_von_Limburg_III.jpg"
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-nubes-2-refranes/quiz-cumulos.jpg",
+      "question": "Si por la mañana ves estas nubes blancas y redondas, ¿qué tiempo hará?",
+      "options": [
+        "Hará buen tiempo",
+        "Habrá una tormenta de nieve",
+        "Lloverá todo el día"
+      ],
+      "answer": 0,
+      "explanation": "Ce sont des cumulus de beau temps (leçon « Los nombres de las nubes »).",
+      "explanationEn": "These are fair-weather cumulus (from the lesson “Los nombres de las nubes”).",
+      "credit": "Kreuzschnabel",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cumulus_mediocris-1.jpg"
+    },
+    {
+      "type": "choice",
+      "question": "Según el refrán, ¿cuándo llueve después de un cielo aborregado?",
+      "options": [
+        "A los tres días",
+        "Esa misma noche",
+        "Dentro de un año"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "statement": "En Sanlúcar de Barrameda, el cielo empedrado anuncia lluvia.",
+      "answer": false,
+      "explanation": "« No anuncian lluvia, sino viento » : vendaval declarado.",
+      "explanationEn": "“They forecast wind, not rain”: vendaval declarado."
+    },
+    {
+      "type": "choice",
+      "question": "Si los precios están por las nubes, las cosas son…",
+      "options": [
+        "muy baratas",
+        "muy caras",
+        "muy bonitas"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill",
+      "sentence": "Si ves ovejas en el cielo, ___ en unos días.",
+      "hint": "llover — ce qui va arriver",
+      "hintEn": "llover — what will happen",
+      "options": [
+        "lloverá",
+        "llovería",
+        "llueva"
+      ],
+      "answer": "lloverá",
+      "explanation": "si + présent → futur.",
+      "explanationEn": "si + present → future."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si ves nubes negras, ¡___ a casa!",
+      "hint": "volver, tú — un conseil",
+      "hintEn": "volver, tú — advice",
+      "options": [
+        "vuelve",
+        "volverías",
+        "volvías"
+      ],
+      "answer": "vuelve",
+      "explanation": "si + présent → impératif : vuelve (volver, tú).",
+      "explanationEn": "si + present → imperative: vuelve (volver, tú)."
+    },
+    {
+      "type": "fill",
+      "sentence": "Si mañana ___ sol, iremos a la playa.",
+      "hint": "hacer — après « si »",
+      "hintEn": "hacer — after “si”",
+      "options": [
+        "hace",
+        "hará",
+        "haría"
+      ],
+      "answer": "hace",
+      "explanation": "Jamais de futur après « si » : si hace sol.",
+      "explanationEn": "Never the future after “si”: si hace sol."
+    },
+    {
+      "type": "translate",
+      "fr": "Si tu es dans les nuages, tu ne m'écoutes pas.",
+      "en": "If your head is in the clouds, you're not listening to me.",
+      "es": "Si estás en las nubes, no me escuchas."
+    }
+  ],
+  "reply": {
+    "prompt": "Mamá, ¿conoces refranes franceses sobre el tiempo? Escríbeme uno y explícamelo con «si»: por ejemplo, «si ves…, lloverá».",
+    "promptFr": "Tu connais des dictons français sur le temps ? Écris-m'en un et explique-le avec « si » : par exemple, « si ves…, lloverá ».",
+    "promptEn": "Do you know any French sayings about the weather? Write me one and explain it with “si”: for example, “si ves…, lloverá”."
+  }
+}
