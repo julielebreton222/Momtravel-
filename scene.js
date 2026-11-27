@@ -489,6 +489,56 @@ const PaperScene = (() => {
     },
   });
 
+  // Finca helpers: a hen, a basket of eggs, a henhouse and an ackee tree with red pods.
+  const hen = (x, base, s = 1, flip = false) => `<g ${CUT} transform="translate(${x} ${base}) scale(${flip ? -s : s} ${s})">
+    <path d="M -3 0 v -6 M 3 0 v -6" stroke="#d9963a" stroke-width="1.8"/>
+    <path d="M -14 -14 Q -16 -24 -8 -22 Q -4 -28 2 -22 Q 8 -20 9 -14 Q 6 -6 -4 -6 Q -12 -6 -14 -14 Z" fill="#a8582f"/>
+    <circle cx="9" cy="-21" r="5" fill="#a8582f"/><path d="M 8 -27 q 2 -3 4 0 q 2 -3 3 1" fill="#d8402f"/>
+    <path d="M 13 -21 l 4 1.5 l -4 1.5 Z" fill="#e8b23a"/><circle cx="10" cy="-22" r="1" fill="#1d1514"/>
+    <path d="M -14 -16 q -5 -6 -3 -10 q 3 4 5 6" fill="#6b3a22"/></g>`;
+  const eggBasket = (x, base) => `<g ${CUT}>
+    <ellipse cx="${x - 7}" cy="${base - 13}" rx="5" ry="6.5" fill="#f6efe2"/><ellipse cx="${x + 2}" cy="${base - 15}" rx="5" ry="6.5" fill="#e9d6b8"/><ellipse cx="${x + 10}" cy="${base - 12}" rx="5" ry="6.5" fill="#f6efe2"/>
+    <path d="M ${x - 16} ${base - 10} h 34 l -4 12 h -26 Z" fill="#b58550"/>
+    <path d="M ${x - 14} ${base - 6} h 30 M ${x - 13} ${base - 2} h 28" stroke="#8a6238" stroke-width="1.2"/>
+    <path d="M ${x - 14} ${base - 10} Q ${x + 1} ${base - 34} ${x + 16} ${base - 10}" stroke="#8a6238" stroke-width="2.4" fill="none"/></g>`;
+  const coop = (x, base) => `<g ${CUT}>
+    <path d="M ${x - 4} ${base} v 10 M ${x + 50} ${base} v 10" stroke="#6b4a2c" stroke-width="4"/>
+    <rect x="${x - 6}" y="${base - 44}" width="58" height="44" fill="#c58b55"/>
+    <path d="M ${x - 14} ${base - 42} L ${x + 23} ${base - 66} L ${x + 60} ${base - 42} Z" fill="#8d4a33"/>
+    <path d="M ${x + 14} ${base} v -20 a 9 9 0 0 1 18 0 v 20 Z" fill="#4a3022"/>
+    <path d="M ${x + 2} ${base - 34} h 8 M ${x + 38} ${base - 34} h 8" stroke="#a87445" stroke-width="2"/>
+    <path d="M ${x + 32} ${base + 2} L ${x + 52} ${base + 14}" stroke="#a87445" stroke-width="4"/></g>`;
+  const ackeeTree = (x, base) => {
+    let g = `<path d="M ${x} ${base} Q ${x - 4} ${base - 50} ${x + 2} ${base - 90}" stroke="#6b4a2c" stroke-width="10" fill="none" stroke-linecap="round"/>
+      <circle cx="${x}" cy="${base - 118}" r="44" fill="#3f7a40"/><circle cx="${x - 34}" cy="${base - 96}" r="28" fill="#4d8a4a"/><circle cx="${x + 34}" cy="${base - 98}" r="30" fill="#356b3a"/>`;
+    const pods = [[-30, -96, 0], [-8, -128, 1], [18, -104, 0], [36, -84, 1], [-44, -80, 1], [6, -82, 0]];
+    for (const [dx, dy, open] of pods) {
+      const px = x + dx; const py = base + dy;
+      g += open
+        ? `<path d="M ${px - 7} ${py} q -2 -10 7 -12 q 9 2 7 12 q -7 7 -14 0 Z" fill="#d8402f"/><ellipse cx="${px}" cy="${py - 4}" rx="3.6" ry="4.4" fill="#f4e6c2"/><circle cx="${px}" cy="${py - 6}" r="2.2" fill="#1d1514"/>`
+        : `<path d="M ${px - 6} ${py} q -1 -12 6 -14 q 7 2 6 14 q -6 5 -12 0 Z" fill="#e2563a"/>`;
+    }
+    return `<g ${CUT}>${g}</g>`;
+  };
+
+  Object.assign(PAINT, {
+    // Lesson "La fruta que se abre sola": life on the finca, jungle behind, hens, eggs and an ackee tree.
+    finca: (y, sx) => {
+      const o = side(sx);
+      const left = sx > 200;
+      return cloudBank(y, B(y), '#cfe9ea')
+        + wave(y + 90, 20, 0.02, 0, B(y), '#2c5a43')
+        + wave(y + 160, 18, 0.024, 2, B(y), '#356b4c')
+        + `<g ${CUT}>${[0, 1, 2, 3, 4, 5].map((i) => leaf(left ? 340 + i * 8 : 10 + i * 8, y + 150 + i * 6, 34, left ? 200 - i * 12 : -20 + i * 12, i % 2 ? '#3f8a55' : '#4d9a5f')).join('')}</g>`
+        + wave(y + 260, 12, 0.02, 1, B(y), '#9cc47a')
+        + ackeeTree(left ? 82 : o.a + 30, y + 360)
+        + coop(left ? 140 : o.b - 70, y + 352)
+        + wave(y + 345, 9, 0.03, 3, B(y), '#86b56a')
+        + hen(o.a + 30, y + 400, 1.15) + hen(o.b + 20, y + 410, 1, true) + hen(o.a - 25, y + 418, 0.95, true)
+        + eggBasket(left ? o.b + 55 : o.a - 55, y + 428);
+    },
+  });
+
   const CYCLE = ['island', 'jungle', 'sea', 'mountain', 'countryside', 'city', 'desert', 'forest', 'snow'];
 
   function build(lessons) {

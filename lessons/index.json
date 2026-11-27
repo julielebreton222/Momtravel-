@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-11-costa-rica-ackee-finca",
+    "title": "La fruta que se abre sola",
+    "titleFr": "Le fruit qui s'ouvre tout seul",
+    "titleEn": "The fruit that opens by itself",
+    "place": "Costa Rica",
+    "placeEn": "Costa Rica",
+    "date": "2026-11-27",
+    "landscape": "finca",
+    "cover": "lessons/media/2026-11-costa-rica-ackee-finca/ackee.jpg",
+    "summaryFr": "La vie de Julie à la finca (les poules, les œufs, la cuisine à tour de rôle), l'achiote… et l'ackee, un fruit délicieux mais dangereux.",
+    "summaryEn": "Julie's life on the finca (the hens, the eggs, taking turns cooking), achiote… and ackee, a delicious but dangerous fruit."
+  },
+  {
     "id": "2026-11-nubes-3-mundo",
     "title": "Nubes del mundo",
     "titleFr": "Nuages du monde",

@@ -1,0 +1,393 @@
+{
+  "id": "2026-11-costa-rica-ackee-finca",
+  "title": "La fruta que se abre sola",
+  "titleFr": "Le fruit qui s'ouvre tout seul",
+  "titleEn": "The fruit that opens by itself",
+  "place": "Costa Rica",
+  "placeEn": "Costa Rica",
+  "date": "2026-11-27",
+  "landscape": "finca",
+  "level": "B1",
+  "cover": "lessons/media/2026-11-costa-rica-ackee-finca/ackee.jpg",
+  "summaryFr": "La vie de Julie à la finca (les poules, les œufs, la cuisine à tour de rôle), l'achiote… et l'ackee, un fruit délicieux mais dangereux.",
+  "summaryEn": "Julie's life on the finca (the hens, the eggs, taking turns cooking), achiote… and ackee, a delicious but dangerous fruit.",
+  "story": [
+    {
+      "sentences": [
+        {
+          "es": "Mamá, ¡me encanta vivir en la finca!",
+          "fr": "Maman, j'adore vivre à la finca !",
+          "en": "Mom, I love living on the finca!"
+        },
+        {
+          "es": "Ya hemos ido a la selva cuatro veces.",
+          "fr": "On est déjà allés quatre fois dans la jungle.",
+          "en": "We've already been to the jungle four times."
+        },
+        {
+          "es": "Por las mañanas, les doy de comer a las gallinas y recojo sus huevos.",
+          "fr": "Le matin, je donne à manger aux poules et je ramasse leurs œufs.",
+          "en": "In the mornings, I feed the hens and collect their eggs."
+        },
+        {
+          "es": "En la casa nos turnamos para cocinar, y siempre comemos platos deliciosos.",
+          "fr": "À la maison, on cuisine à tour de rôle, et on mange toujours de bons petits plats.",
+          "en": "At the house we take turns cooking, and we always eat delicious meals."
+        },
+        {
+          "es": "¡Y hace poco cociné con achiote!",
+          "fr": "Et récemment, j'ai cuisiné avec de l'achiote !",
+          "en": "And I recently cooked with achiote!"
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "es": "El achiote es una planta de la América tropical, y aquí en Costa Rica mucha gente lo llama «achote».",
+          "fr": "L'achiote est une plante de l'Amérique tropicale, et ici au Costa Rica beaucoup de gens l'appellent « achote ».",
+          "en": "Achiote is a plant from tropical America, and here in Costa Rica many people call it “achote”."
+        },
+        {
+          "es": "Su fruto tiene pelitos por fuera y, por dentro, muchas semillas rojas.",
+          "fr": "Son fruit a de petits poils dehors et, dedans, plein de graines rouges.",
+          "en": "Its fruit has little hairs on the outside and, inside, lots of red seeds."
+        },
+        {
+          "es": "Con esas semillas, el arroz, los guisos y los tamales se ponen de un color rojo anaranjado.",
+          "fr": "Avec ces graines, le riz, les ragoûts et les tamales prennent une couleur rouge orangé.",
+          "en": "Those seeds turn rice, stews and tamales a red-orange color."
+        },
+        {
+          "es": "Los pueblos indígenas lo han usado durante siglos como colorante, condimento y medicina.",
+          "fr": "Les peuples autochtones l'utilisent depuis des siècles comme colorant, comme condiment et comme remède.",
+          "en": "Indigenous peoples have used it for centuries as a dye, a seasoning and a medicine."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-costa-rica-ackee-finca/achiote.jpg",
+      "caption": "Un fruit d'achiote ouvert, avec ses graines rouges.",
+      "captionEn": "An open achiote fruit with its red seeds.",
+      "credit": "Leonardo Ré-Jorge",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bixa_orellana_fruit_open.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "En el Caribe de Costa Rica, en la provincia de Limón, hay una fruta muy especial: el ackee.",
+          "fr": "Dans les Caraïbes du Costa Rica, dans la province de Limón, il y a un fruit très spécial : l'ackee.",
+          "en": "On Costa Rica's Caribbean coast, in the province of Limón, there is a very special fruit: ackee."
+        },
+        {
+          "es": "Es originario de África occidental y llegó a Jamaica en el siglo XVIII.",
+          "fr": "Il vient d'Afrique de l'Ouest et il est arrivé en Jamaïque au XVIIIe siècle.",
+          "en": "It comes from West Africa and reached Jamaica in the 18th century."
+        },
+        {
+          "es": "Hoy es la fruta nacional de Jamaica, y en Limón lo comen sobre todo las familias afrocaribeñas.",
+          "fr": "Aujourd'hui, c'est le fruit national de la Jamaïque, et à Limón ce sont surtout les familles afro-caribéennes qui en mangent.",
+          "en": "Today it is the national fruit of Jamaica, and in Limón it is eaten mostly by Afro-Caribbean families."
+        },
+        {
+          "es": "El fruto es rojo y, cuando está maduro, se abre solo.",
+          "fr": "Le fruit est rouge et, quand il est mûr, il s'ouvre tout seul.",
+          "en": "The fruit is red, and when it is ripe, it opens by itself."
+        },
+        {
+          "es": "Dentro hay tres semillas negras y brillantes, rodeadas de una pulpa de color crema.",
+          "fr": "Dedans, il y a trois graines noires et brillantes, entourées d'une chair couleur crème.",
+          "en": "Inside there are three shiny black seeds, surrounded by cream-colored flesh."
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-costa-rica-ackee-finca/ackee.jpg",
+      "caption": "Des ackees mûrs, ouverts tout seuls sur l'arbre (Jamaïque).",
+      "captionEn": "Ripe ackees that have opened by themselves on the tree (Jamaica).",
+      "credit": "Ralf Steinberger",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ripe_ackee_fruit_in_Jamaica._The_white_flesh_is_eaten_cooked_for_breakfast,_with_salt_fish_or_the_like._(33317955982).jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Pero ¡cuidado! El ackee puede ser muy peligroso.",
+          "fr": "Mais attention ! L'ackee peut être très dangereux.",
+          "en": "But be careful! Ackee can be very dangerous."
+        },
+        {
+          "es": "Si no está maduro, es venenoso, y las semillas negras son siempre venenosas.",
+          "fr": "S'il n'est pas mûr, il est toxique, et les graines noires sont toujours toxiques.",
+          "en": "If it isn't ripe, it is poisonous, and the black seeds are always poisonous."
+        },
+        {
+          "es": "Por eso solo se come la pulpa de los frutos que se han abierto solos en el árbol.",
+          "fr": "C'est pour ça qu'on ne mange que la chair des fruits qui se sont ouverts tout seuls sur l'arbre.",
+          "en": "That's why people only eat the flesh of fruits that have opened by themselves on the tree."
+        },
+        {
+          "es": "En Jamaica lo cocinan con pescado salado: es su plato nacional, el «ackee and saltfish».",
+          "fr": "En Jamaïque, on le cuisine avec du poisson salé : c'est leur plat national, le « ackee and saltfish ».",
+          "en": "In Jamaica they cook it with salt fish: it is their national dish, “ackee and saltfish”."
+        },
+        {
+          "es": "Cocinado, ¡parece un revoltillo de huevos!",
+          "fr": "Cuit, on dirait des œufs brouillés !",
+          "en": "Cooked, it looks like scrambled eggs!"
+        }
+      ]
+    },
+    {
+      "image": "lessons/media/2026-11-costa-rica-ackee-finca/plato.jpg",
+      "caption": "« Ackee and saltfish », le plat national de la Jamaïque.",
+      "captionEn": "“Ackee and saltfish”, the national dish of Jamaica.",
+      "credit": "Dug Song",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ackee-saltfish.jpg"
+    },
+    {
+      "sentences": [
+        {
+          "es": "Te mando un abrazo muy fuerte desde la finca.",
+          "fr": "Je t'envoie un très gros câlin depuis la finca.",
+          "en": "Sending you a big hug from the finca."
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "es": "la finca",
+      "fr": "la ferme, le domaine agricole",
+      "en": "farm",
+      "note": "En Amérique latine, « la finca » est une propriété à la campagne, souvent avec des cultures et des animaux.",
+      "noteEn": "In Latin America, “la finca” is a country property, often with crops and animals."
+    },
+    {
+      "es": "la selva",
+      "fr": "la jungle, la forêt tropicale",
+      "en": "jungle, rainforest"
+    },
+    {
+      "es": "dar de comer",
+      "match": "doy de comer",
+      "fr": "donner à manger",
+      "en": "to feed",
+      "note": "« Les doy de comer a las gallinas » : je donne à manger aux poules.",
+      "noteEn": "“Les doy de comer a las gallinas”: I feed the hens."
+    },
+    {
+      "es": "la gallina",
+      "match": "gallinas",
+      "fr": "la poule",
+      "en": "hen",
+      "note": "Le coq, c'est « el gallo ».",
+      "noteEn": "A rooster is “el gallo”."
+    },
+    {
+      "es": "recoger",
+      "match": "recojo",
+      "fr": "ramasser, récolter",
+      "en": "to collect, pick up",
+      "note": "Le g devient j devant o : yo recojo.",
+      "noteEn": "The g becomes j before o: yo recojo."
+    },
+    {
+      "es": "turnarse",
+      "match": "nos turnamos",
+      "fr": "faire à tour de rôle, se relayer",
+      "en": "to take turns"
+    },
+    {
+      "es": "el achiote",
+      "fr": "l'achiote, le rocou",
+      "en": "achiote, annatto",
+      "note": "Au Costa Rica, on dit souvent « achote ». En français, la plante s'appelle aussi « rocouyer ».",
+      "noteEn": "In Costa Rica people often say “achote”. In English it's also called annatto."
+    },
+    {
+      "es": "la semilla",
+      "match": "semillas",
+      "fr": "la graine",
+      "en": "seed"
+    },
+    {
+      "es": "el guiso",
+      "match": "guisos",
+      "fr": "le ragoût",
+      "en": "stew"
+    },
+    {
+      "es": "maduro",
+      "fr": "mûr",
+      "en": "ripe",
+      "note": "Attention : « maduro » veut aussi dire « mûr, adulte » pour une personne.",
+      "noteEn": "Also used for people: “mature”."
+    },
+    {
+      "es": "venenoso",
+      "fr": "vénéneux, toxique",
+      "en": "poisonous"
+    },
+    {
+      "es": "el pescado",
+      "match": "pescado salado",
+      "fr": "le poisson (à manger)",
+      "en": "fish (as food)",
+      "note": "« El pez » est le poisson vivant, « el pescado » celui qu'on mange.",
+      "noteEn": "“El pez” is the live fish, “el pescado” the one you eat."
+    },
+    {
+      "es": "el revoltillo",
+      "fr": "les œufs brouillés",
+      "en": "scrambled eggs",
+      "note": "Mot d'Amérique centrale et des Caraïbes. En Espagne, on dit « huevos revueltos ».",
+      "noteEn": "Used in Central America and the Caribbean. In Spain it's “huevos revueltos”."
+    }
+  ],
+  "grammar": {
+    "title": "Le passé composé espagnol (pretérito perfecto) ou le passé simple (indefinido) ?",
+    "titleEn": "Pretérito perfecto or indefinido?",
+    "explanation": "Le pretérito perfecto se forme avec « haber » au présent + le participe : he, has, ha, hemos, habéis, han + cocinado, ido, abierto… On l'utilise pour une expérience jusqu'à maintenant, souvent avec « ya » (déjà), « todavía no » (pas encore) ou « nunca » : « ya hemos ido a la selva cuatro veces ».\n\nL'indefinido raconte une action terminée, à un moment précis du passé : « hace poco cociné con achiote », « llegó a Jamaica en el siglo XVIII ».\n\nEn Amérique latine (et au Costa Rica), on utilise l'indefinido plus souvent qu'en Espagne, même pour un passé tout récent. Mais pour une expérience (« déjà », « jamais »), on garde volontiers le pretérito perfecto.",
+    "explanationEn": "The pretérito perfecto is formed with “haber” in the present + the past participle: he, has, ha, hemos, habéis, han + cocinado, ido, abierto… It's used for experience up to now, often with “ya” (already), “todavía no” (not yet) or “nunca” (never): “ya hemos ido a la selva cuatro veces”.\n\nThe indefinido tells a finished action at a specific time in the past: “hace poco cociné con achiote”, “llegó a Jamaica en el siglo XVIII”.\n\nIn Latin America (Costa Rica included), people use the indefinido more than in Spain, even for the very recent past. But for experience (“already”, “never”), the pretérito perfecto is still common.",
+    "examples": [
+      {
+        "es": "Ya hemos ido a la selva cuatro veces.",
+        "fr": "On est déjà allés quatre fois dans la jungle. (expérience → perfecto)",
+        "en": "We've already been to the jungle four times. (experience → perfecto)"
+      },
+      {
+        "es": "Los pueblos indígenas lo han usado durante siglos.",
+        "fr": "Les peuples autochtones l'utilisent depuis des siècles. (jusqu'à aujourd'hui → perfecto)",
+        "en": "Indigenous peoples have used it for centuries. (up to now → perfecto)"
+      },
+      {
+        "es": "¡Y hace poco cociné con achiote!",
+        "fr": "Et récemment, j'ai cuisiné avec de l'achiote ! (moment précis → indefinido)",
+        "en": "And I recently cooked with achiote! (specific moment → indefinido)"
+      },
+      {
+        "es": "Llegó a Jamaica en el siglo XVIII.",
+        "fr": "Il est arrivé en Jamaïque au XVIIIe siècle. (date → indefinido)",
+        "en": "It reached Jamaica in the 18th century. (date → indefinido)"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-costa-rica-ackee-finca/quiz-ackee-cerrado.jpg",
+      "credit": "Jerome Walker",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ackee_001.jpg",
+      "question": "Este ackee todavía está cerrado. ¿Se puede comer?",
+      "options": [
+        "No, todavía no está maduro",
+        "Sí, crudo y con las semillas",
+        "Sí, si se cocina mucho"
+      ],
+      "answer": 0,
+      "explanation": "On ne mange que les ackees qui se sont ouverts tout seuls sur l'arbre.",
+      "explanationEn": "You only eat ackees that have opened by themselves on the tree."
+    },
+    {
+      "type": "picture",
+      "image": "lessons/media/2026-11-costa-rica-ackee-finca/quiz-achiote.jpg",
+      "credit": "Eric in SF",
+      "license": "CC BY 2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Bixa_orellana_seeds.jpg",
+      "question": "¿Qué fruto es este?",
+      "options": [
+        "El ackee",
+        "El cacao",
+        "El achiote"
+      ],
+      "answer": 2,
+      "explanation": "Des petits poils dehors, des graines rouges dedans : l'achiote.",
+      "explanationEn": "Little hairs outside, red seeds inside: achiote."
+    },
+    {
+      "type": "choice",
+      "question": "¿Cuántas veces han ido a la selva?",
+      "options": [
+        "Dos veces",
+        "Cuatro veces",
+        "Ninguna"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué hace Julie por las mañanas?",
+      "options": [
+        "Va a la playa",
+        "Cocina para todos",
+        "Les da de comer a las gallinas y recoge los huevos"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "truefalse",
+      "statement": "Las semillas negras del ackee se pueden comer.",
+      "answer": false,
+      "explanation": "« Las semillas negras son siempre venenosas. »",
+      "explanationEn": "“The black seeds are always poisonous.”"
+    },
+    {
+      "type": "truefalse",
+      "statement": "El ackee es originario de África occidental.",
+      "answer": true
+    },
+    {
+      "type": "fill",
+      "sentence": "Ya ___ a la selva cuatro veces.",
+      "hint": "ir, nosotros — une expérience jusqu'à maintenant",
+      "hintEn": "ir, nosotros — experience up to now",
+      "options": [
+        "hemos ido",
+        "íbamos",
+        "iremos"
+      ],
+      "answer": "hemos ido",
+      "explanation": "« Ya » + expérience → pretérito perfecto : hemos ido.",
+      "explanationEn": "“Ya” + experience → pretérito perfecto: hemos ido."
+    },
+    {
+      "type": "fill",
+      "sentence": "El ackee ___ a Jamaica en el siglo XVIII.",
+      "hint": "llegar — une date précise",
+      "hintEn": "llegar — a specific date",
+      "options": [
+        "ha llegado",
+        "llegó",
+        "llega"
+      ],
+      "answer": "llegó",
+      "explanation": "Une date précise et terminée → indefinido.",
+      "explanationEn": "A specific, finished time → indefinido."
+    },
+    {
+      "type": "fill",
+      "sentence": "Con el achiote, el arroz se pone de color ___.",
+      "options": [
+        "rojo anaranjado",
+        "azul",
+        "verde"
+      ],
+      "answer": "rojo anaranjado"
+    },
+    {
+      "type": "translate",
+      "fr": "Je n'ai jamais goûté l'ackee.",
+      "en": "I've never tasted ackee.",
+      "es": "Nunca he probado el ackee."
+    }
+  ],
+  "reply": {
+    "prompt": "Mamá, ¿qué has cocinado esta semana? ¿Alguna vez has probado una fruta rara o has cocinado con una especia nueva? ¡Cuéntame!",
+    "promptFr": "Qu'est-ce que tu as cuisiné cette semaine ? As-tu déjà goûté un fruit bizarre ou cuisiné avec une nouvelle épice ? Raconte-moi !",
+    "promptEn": "What have you cooked this week? Have you ever tasted an unusual fruit or cooked with a new spice? Tell me!"
+  }
+}
